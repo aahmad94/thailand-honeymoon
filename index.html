@@ -5,11 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Thailand Honeymoon — 10–23 Jan 2027</title>
 <style>
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;font-family:Georgia,serif;background:#faf7f2;color:#1c1917;line-height:1.55}
 header{background:#134e4a;color:#fff;padding:2rem 1.25rem}
 .wrap{max-width:740px;margin:0 auto;padding:1.25rem}
 h1{font-weight:600;font-size:1.7rem;margin:0 0 .35rem}
-h2{color:#134e4a;font-size:1.2rem}
+h2{color:#134e4a;font-size:1.2rem;margin:.9rem 0 .45rem}
+.sec{display:flex;align-items:center;justify-content:space-between;gap:.6rem;scroll-margin-top:12px}
+.sec h2{margin:.9rem 0 .45rem;flex:1 1 auto;min-width:0}
+a.top{flex:0 0 auto;white-space:nowrap;font-size:.75rem;line-height:1.2;color:#134e4a;text-decoration:none;border:1px solid #134e4a;border-radius:999px;padding:.22rem .55rem;background:#fff}
+a.top:hover,a.top:focus{background:#134e4a;color:#fff}
+#index,#booked,#booking-requested,#flights,#sleep,#move,#days,#pictures,#shopping,#bangkok,#chiang-mai,#krabi,#phuket,#shop-bangkok,#shop-chiang-mai,#shop-krabi,#shop-phuket,[id^="day-"],[id^="pic"]{scroll-margin-top:12px}
+.toc{margin:.2rem 0 0;padding-left:1.15rem}
+.toc li{margin:.18rem 0}
+.toc ul{margin:.15rem 0 .35rem;padding-left:1.1rem}
+.toc a{color:#134e4a}
+tr[id]{scroll-margin-top:12px}
+@media (max-width:520px){
+.sec{gap:.4rem}
+a.top{font-size:.7rem;padding:.2rem .48rem}
+}
 a.sheet{display:inline-block;margin-top:.8rem;background:#fff;color:#134e4a;text-decoration:none;font-weight:600;padding:.45rem .8rem;border-radius:999px}
 a.n{display:inline-block;background:#134e4a;color:#fff;text-decoration:none;font-size:.72rem;padding:.05rem .38rem;border-radius:999px;margin-left:.2rem;vertical-align:super}
 .card{background:#fff;border:1px solid #e7e0d6;border-radius:14px;padding:1rem;margin:.75rem 0}
@@ -21,11 +37,59 @@ figure img{width:100%;height:220px;object-fit:cover;border-radius:12px;display:b
 figcaption{font-size:.85rem;color:#57534e;margin-top:.35rem}
 </style>
 </head>
-<body>
+<body id="top">
 <header><div class="wrap" style="padding-top:0;padding-bottom:0"><h1>10–23 January 2027</h1><p>Adeel and Khadija. Lahore night flight, Bangkok, Chiang Mai, Avani Krabi, Ayara Kamala, home Saturday.</p><a class="sheet" href="https://docs.google.com/spreadsheets/d/17u6WbkWd4Rahf2wSTU9_dW2BuaPe8zLbGDSgJpSN1qM/edit">Open the itinerary spreadsheet</a></div></header>
 <div class="wrap">
+<div class="sec" id="index"><h2>Index</h2><a class="top" href="#top">Back to top</a></div>
+<nav class="card" aria-label="Itinerary index">
+<ol class="toc">
+<li><a href="#booked">Booked</a></li>
+<li><a href="#booking-requested">Booking requested</a></li>
+<li><a href="#flights">Flights to hold</a></li>
+<li><a href="#sleep">Where we sleep</a></li>
+<li><a href="#move">How we move</a></li>
+<li><a href="#days">Day-by-day</a>
+<ul>
+<li><a href="#day-sat-9">Sat 9 — On the plane</a></li>
+<li><a href="#bangkok">Bangkok</a>
+<ul>
+<li><a href="#day-sun-10">Sun 10 Jan</a></li>
+<li><a href="#day-mon-11">Mon 11 Jan</a></li>
+</ul></li>
+<li><a href="#chiang-mai">Chiang Mai</a>
+<ul>
+<li><a href="#day-tue-12">Tue 12 Jan</a></li>
+<li><a href="#day-wed-13">Wed 13 Jan</a></li>
+<li><a href="#day-thu-14">Thu 14 Jan</a></li>
+</ul></li>
+<li><a href="#krabi">Krabi</a>
+<ul>
+<li><a href="#day-fri-15">Fri 15 Jan</a></li>
+<li><a href="#day-sat-16">Sat 16 Jan</a></li>
+<li><a href="#day-sun-17">Sun 17 Jan</a></li>
+<li><a href="#day-mon-18">Mon 18 Jan</a></li>
+<li><a href="#day-tue-19">Tue 19 Jan</a></li>
+</ul></li>
+<li><a href="#phuket">Phuket</a>
+<ul>
+<li><a href="#day-wed-20">Wed 20 Jan</a></li>
+<li><a href="#day-thu-21">Thu 21 Jan</a></li>
+<li><a href="#day-fri-22">Fri 22 Jan</a></li>
+</ul></li>
+<li><a href="#day-sat-23">Sat 23 — Home</a></li>
+</ul></li>
+<li><a href="#pictures">Pictures</a></li>
+<li><a href="#shopping">Shopping &amp; places of interest</a>
+<ul>
+<li><a href="#shop-bangkok">Bangkok</a></li>
+<li><a href="#shop-chiang-mai">Chiang Mai</a></li>
+<li><a href="#shop-krabi">Krabi</a></li>
+<li><a href="#shop-phuket">Phuket</a></li>
+</ul></li>
+</ol>
+</nav>
 <div class="card"><strong>Current sheet:</strong> <a href="https://docs.google.com/spreadsheets/d/17u6WbkWd4Rahf2wSTU9_dW2BuaPe8zLbGDSgJpSN1qM/edit">thailand-honeymoon-jan-2027</a>. Pink rows are hotel changes and the flight home. Booked stays and activities are below.</div>
-<h2>Booked</h2>
+<div class="sec" id="booked"><h2>Booked</h2><a class="top" href="#index">Back to top</a></div>
 <div class="card">
 <p><span class="ok">Confirmed.</span> <a href="https://www.marriott.com/en-us/hotels/bkksi-royal-orchid-sheraton-riverside-hotel-bangkok/overview/">Royal Orchid Sheraton Riverside</a>, 10–12 Jan, 2 nights. Confirmation <strong>90355825</strong>. Deluxe king, river view. <a class="n" href="#pic1">1</a></p>
 <p>Total 11,227.82 THB. Booked with a friend's family-member discount. The app shows 1 room, 1 guest. Add Khadija before arrival, and request early check-in for the 6–7 AM landing.</p>
@@ -37,26 +101,26 @@ figcaption{font-size:.85rem;color:#57534e;margin-top:.35rem}
 <div class="card">
 <p><span class="ok">Confirmed.</span> Chom Cafe and Restaurant, Chiang Mai: Wed 13 Jan 1:30 PM, 2 people, AutoReserve <b>5512304</b>. Table only. ¥1,000 confirmation fee paid, non-refundable; pay for food at the restaurant.</p>
 </div>
-<h2>Booking requested</h2>
+<div class="sec" id="booking-requested"><h2>Booking requested</h2><a class="top" href="#index">Back to top</a></div>
 <div class="card">
 <p><strong>BOOKING REQUESTED / NOT CONFIRMED.</strong> <a href="https://krabiboattour.com/ao-nang-hong-islands-full-day-tour-with-lunch-and-360-view/">GR Rungtawan speedboat group tour</a>, Hong Islands, Sunday 17 Jan. THB 1,600 per person plus THB 300 per person park fee. Halal buffet lunch. No alcohol allowed. No confirmation number yet. Not paid. <a class="n" href="#pic5">5</a></p>
 <p><strong>BOOKING REQUESTED / NOT CONFIRMED.</strong> <a href="https://www.krabicastawaytours.com/phi-phi-islands-trip">Krabi Castaway Tours</a>, private Phi Phi Islands speedboat, Monday 18 Jan. Email request sent 22 Dec 2026. No confirmation number yet. Not paid. Hotel pickup 08:00 from Avani+ Ao Nang Cliff, back about 15:00. Stops: Maya Bay at about 09:00 (no swimming), Pileh Lagoon, Viking Cave, Monkey Beach, snorkeling at Loh Samah Bay with a picnic lunch, Bamboo Island. From THB 17,000 per couple (about USD 497 / PKR 137,510), national park fees included. Halal lunch requested: no pork and no alcohol. Contact: <a href="mailto:info@krabicastaway.com">info@krabicastaway.com</a>, +66 92 843 8557.</p>
 </div>
-<h2>Flights to hold</h2>
+<div class="sec" id="flights"><h2>Flights to hold</h2><a class="top" href="#index">Back to top</a></div>
 <div class="card">
 <p><a href="https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTA5Ih8KA0xIRRIKMjAyNy0wMS0wORoDQktLKgJURzIDMzQ2agcIARIDTEhFcgcIARIDQktLQAFIAXABggELCP___________wGYAQI&tfu=CmxDalJJTWpkbU0xUnBWV2x0UzI5QlJteHRXRkZDUnkwdExTMHRMUzE1Ykdab01pMXVNVUZCUVVGQlIzSkJXRFpqVHpKa05WTkJFZ1ZVUnpNME5ob0xDUHI3QWhBQ0dnTlZVMFE0SEhENit3ST0SAggAIgA">LHE → BKK, night of 9 Jan</a> — Thai TG346. Lands BKK 05:10 on 10 Jan. Out of the airport around 06:30–07:00. Book her name exactly as the current passport.</p>
 <p><a href="https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTEyIh8KA0JLSxIKMjAyNy0wMS0xMhoDQ05YKgJURzIDMTA2agcIARIDQktLcgcIARIDQ05YQAFIAXABggELCP___________wGYAQI&tfu=CmhDalJJV0VwVlRVRlhjMVZuV0ZWQlFVeHROVkZDUnkwdExTMHRMUzB0TFMxMmQzbHFPVUZCUVVGQlIzSkJVMGgzVDI5RVpVbEJFZ1ZVUnpFd05ob0tDTmxLRUFJYUExVlRSRGdjY05sSxICCAAiAA">BKK → CNX, 12 Jan</a> — Thai TG106. Checkout Sheraton that morning.</p>
 <p><a href="https://www.google.com/travel/flights/booking?tfs=CBwQAhpGEgoyMDI3LTAxLTE1IiAKA0NOWBIKMjAyNy0wMS0xNRoDS0JWKgJGRDIEMzA3NmoHCAESA0NOWHINCAMSCS9tLzAxZzltZkABSAFwAYIBCwj___________8BmAEC&tfu=CmxDalJJVm5Sb2RGODFjekI1Y2pCQlJrMXdjR2RDUnkwdExTMHRMUzEyZEd0MU5TMXVNVUZCUVVGQlIzSkJVMUpGUkcxQ1lqUkJFZ1pHUkRNd056WWFDZ2lFZGhBQ0dnTlZVMFE0SEhDRWRnPT0SAggAIgMKATA">CNX → KBV, 15 Jan</a> — AirAsia FD3076. Avani car from KBV is 25–35 minutes.</p>
 <p><a href="https://www.google.com/travel/flights/booking?tfs=CBwQAhpmEgoyMDI3LTAxLTIzIh8KA0hLVBIKMjAyNy0wMS0yMxoDQktLKgJURzIDMjA4Ih8KA0JLSxIKMjAyNy0wMS0yMxoDTEhFKgJURzIDMzQ1ag0IAxIJL20vMGZfcjFfcgcIARIDTEhFQAFIAXABggELCP___________wGYAQI&tfu=CnRDalJJWDJkWU1scGxNSGRIWkdOQlIweHJVbmRDUnkwdExTMHRMUzB0TFhaMGVuSXhOMEZCUVVGQlIzSkJXREJSU1RNdFpITkJFZ3RVUnpJd09IeFVSek0wTlJvTENQeTRBeEFDR2dOVlUwUTRISEQ4dUFNPRICCAAiAwoBMA">HKT → BKK → LHE, 23 Jan</a> — TG208 13:40, land BKK 15:10, 3h15 layover, TG345 18:25 → LHE 21:40. Ayara to the airport is 35–45 minutes. Leave 2.5 hours before the Phuket flight.</p>
 </div>
-<h2>Where we sleep</h2>
+<div class="sec" id="sleep"><h2>Where we sleep</h2><a class="top" href="#index">Back to top</a></div>
 <div class="card">
 <p><strong>10–12 Jan — <a href="https://www.marriott.com/en-us/hotels/bkksi-royal-orchid-sheraton-riverside-hotel-bangkok/overview/">Royal Orchid Sheraton</a>, confirmation 90355825.</strong> Deluxe king, river view. 11,227.82 THB for two nights. <a class="n" href="#pic1">1</a></p>
 <p><strong>12–15 Jan — <a href="https://www.booking.com/hotel/th/phra-singh-village-chiang-mai.html">Phra Singh Village</a>, Deluxe with Balcony.</strong> About $500. Walk to Wat Phra Singh <a class="n" href="#pic2">2</a>.</p>
 <p><strong>15–20 Jan — <a href="https://www.booking.com/hotel/th/aonang-cliff-beach-resort.html">Avani Ao Nang Cliff Krabi Resort</a>, five nights</strong> <a class="n" href="#pic4">4</a>. Pier for Railay and the Phuket boat is next door.</p>
 <p><strong>20–23 Jan — <a href="https://www.booking.com/hotel/th/ayara-kamala-resort-spa.html">Ayara Kamala</a>, Grand Thai with ocean view and spa bath.</strong> Refundable. Breakfast included. Skip prepaid lunch and dinner. <a class="n" href="#pic6">6</a></p>
 </div>
-<h2>How we move</h2>
+<div class="sec" id="move"><h2>How we move</h2><a class="top" href="#index">Back to top</a></div>
 <div class="card">
 <p>No car rental. Grab in Bangkok, Chiang Mai, and Phuket. Avani hotel car from KBV.</p>
 <p><strong>10 Jan, JODD Fairs night market, Bangkok:</strong> PLANNED, walk-in around 18:00. NEW LOCATION: JODD Fairs Ratchada, Ratchadaphisek Road beside Big C Place Ratchadaphisek (Din Daeng / Huai Khwang), 3-minute walk from MRT Thailand Cultural Centre Exit 4. Open daily 17:00–01:00, about 800 stalls. About 30–40 min from the Sheraton by Grab. The old site behind Central Rama 9 closed in January 2025 and some maps still show it, so check the pin says Ratchadaphisek / Thailand Cultural Centre. Halal flag: the famous Leng Saap 'volcano ribs' are pork and beer is everywhere; look for halal-signed stalls.</p>
@@ -67,34 +131,34 @@ figcaption{font-size:.85rem;color:#57534e;margin-top:.35rem}
 <p><strong>23 Jan, Ayara to HKT:</strong> 28 km, 35–45 minutes. Leave 2.5 hours before TG208 (13:40), about 11:10.</p>
 <p>Railay longtails need no booking <a class="n" href="#pic4">4</a>. Hong Islands: GR Rungtawan speedboat group tour, booking requested / not confirmed <a class="n" href="#pic5">5</a>.</p>
 </div>
-<h2>Day-by-day</h2>
+<div class="sec" id="days"><h2>Day-by-day</h2><a class="top" href="#index">Back to top</a></div>
 <div class="card"><table>
 <tr><th>Date</th><th>Where</th><th>Do</th></tr>
-<tr><td>Sat 9</td><td>On the plane</td><td>TG346 LHE to BKK. Not a hotel night.</td></tr>
-<tr><td>Sun 10</td><td>Bangkok</td><td>Land BKK 05:10 on TG346. Out of the airport around 06:30–07:00. Sheraton bag drop around 07:30–08:00, conf 90355825. <a class="n" href="#pic1">1</a> Quick breakfast. 09:30–11:30 <a href="https://www.healthlandspa.com/en/location/bangkok/sathorn">Health Land Sathorn</a>, confirmed, paid, booking 08-20261222-0011. Foot Massage 120 min each. Arrive 09:15. Back to the Sheraton around noon to meet Jack for check-in (12:30). Indus late lunch 2:00 PM, Bangkok (Sukhumvit Soi 26, Phrom Phong BTS). Chope 2SGJS9BXH4WX. Afternoon: maybe ICONSIAM, then back to the Sheraton to rest or nap if needed. Evening, around 18:00: JODD Fairs night market, Bangkok — PLANNED, walk-in. NEW LOCATION: JODD Fairs Ratchada, Ratchadaphisek Road beside Big C Place Ratchadaphisek (Din Daeng / Huai Khwang), 3-minute walk from MRT Thailand Cultural Centre Exit 4. Open daily 17:00–01:00, about 800 stalls. About 30–40 min from the Sheraton by Grab. Note: the old site behind Central Rama 9 closed in January 2025 and some maps still show it, so check the pin says Ratchadaphisek / Thailand Cultural Centre. Halal flag: the famous Leng Saap 'volcano ribs' are pork and beer is everywhere; look for halal-signed stalls.</td></tr>
-<tr><td>Mon 11</td><td>Bangkok</td><td>ICONSIAM or one temple. Last Bangkok night. Maybe: LABX beauty clinic, Siam Square One, 6th floor, Bangkok. Nearest transit: BTS Siam. Tentative (might visit at some point). Wat Arun (the only temple planned): from the Sheraton's Si Phraya pier take the Chao Phraya Express boat to Tha Tien pier, then the short cross-river ferry to Wat Arun (two boats). The Riverside Faraya halal dinner cruise on Jan 11: not planned for now.</td></tr>
-<tr><td>Tue 12</td><td>Chiang Mai</td><td>TG106. Check in Phra Singh Village. <a class="n" href="#pic2">2</a></td></tr>
-<tr><td>Wed 13</td><td>Chiang Mai</td><td>Balloon confirmed. Ref 20261005-6ac3d8d8c53f6. Pickup ~5:30. <a class="n" href="#pic3">3</a> Chom Cafe lunch 1:30 PM (Mae Hia, ~20-30 min Grab).</td></tr>
-<tr><td>Thu 14</td><td>Chiang Mai</td><td>Doi Suthep, cooking class, or couples spa.</td></tr>
-<tr><td>Fri 15</td><td>Avani</td><td>FD3076 to Krabi. Check in. Hong Islands request already sent; wait for confirmation.</td></tr>
-<tr><td>Sat 16</td><td>Avani</td><td>Railay by longtail. <a class="n" href="#pic4">4</a></td></tr>
-<tr><td>Sun 17</td><td>Avani</td><td>Hong Islands, <a href="https://krabiboattour.com/ao-nang-hong-islands-full-day-tour-with-lunch-and-360-view/">GR Rungtawan speedboat group tour</a>. BOOKING REQUESTED / NOT CONFIRMED. THB 1,600 per person plus THB 300 per person park fee. Halal buffet lunch. No alcohol allowed. <a class="n" href="#pic5">5</a></td></tr>
-<tr><td>Mon 18</td><td>Avani</td><td>Full-day private Phi Phi Islands speedboat with <a href="https://www.krabicastawaytours.com/phi-phi-islands-trip">Krabi Castaway Tours</a>. BOOKING REQUESTED / NOT CONFIRMED. Email request sent 22 Dec 2026. No confirmation number yet. Hotel pickup 08:00 from Avani+ Ao Nang Cliff, back about 15:00. Stops: Maya Bay at about 09:00 (no swimming), Pileh Lagoon, Viking Cave, Monkey Beach, snorkeling at Loh Samah Bay with a picnic lunch, Bamboo Island. From THB 17,000 per couple (about USD 497 / PKR 137,510), national park fees included. Halal lunch requested: no pork and no alcohol. Contact: info@krabicastaway.com, +66 92 843 8557. Beach or hotel spa if time after return.</td></tr>
-<tr><td>Tue 19</td><td>Avani</td><td>Buffer. Pack.</td></tr>
-<tr><td>Wed 20</td><td>Ayara</td><td>Boat 11:30, Rassada 12:30, Grab 35–50 min. <a class="n" href="#pic6">6</a></td></tr>
-<tr><td>Thu 21</td><td>Ayara</td><td><a href="https://reservation.phuketmountain-elephantcare.com/">Phuket Mountain Elephant Care</a>, Fun Program. Not booked yet. The Jan 21 elephant program is still being decided.</td></tr>
-<tr><td>Fri 22</td><td>Ayara</td><td>Massage. Pack. Book the airport Grab. ~16:00–19:00 <a href="https://www.google.com/maps/search/?api=1&query=Cafe+Phuket+Viewpoint+255+Phrabaramee+Rd+Patong">Cafe Phuket Viewpoint</a>, Phuket — sunset cafe. PLANNED, walk-in. No reservation needed. 255 Phrabaramee Rd, Patong, Kathu, Phuket 83150 (coast road between Kamala and Patong, about 15 min by Grab from Ayara Kamala). Open daily 10:30–19:30; sunset around 18:20. Arrive before 16:00 for the lower sunset terrace. Cash only. Minimum 1 food + 1 drink per person (or a 200–300 THB seat fee). Drinks about 150–400 THB, food 250–500 THB. Swing photo about 100 THB. Halal flag: not halal and serves cocktails; stick to coffee, mocktails, smoothies and the vegetarian/vegan or seafood dishes.</td></tr>
-<tr><td>Sat 23</td><td>Home</td><td>35–45 min to HKT. TG208 13:40, TG345 18:25 to LHE.</td></tr>
+<tr id="day-sat-9"><td>Sat 9</td><td>On the plane</td><td>TG346 LHE to BKK. Not a hotel night.</td></tr>
+<tr id="day-sun-10"><td>Sun 10</td><td id="bangkok">Bangkok</td><td>Land BKK 05:10 on TG346. Out of the airport around 06:30–07:00. Sheraton bag drop around 07:30–08:00, conf 90355825. <a class="n" href="#pic1">1</a> Quick breakfast. 09:30–11:30 <a href="https://www.healthlandspa.com/en/location/bangkok/sathorn">Health Land Sathorn</a>, confirmed, paid, booking 08-20261222-0011. Foot Massage 120 min each. Arrive 09:15. Back to the Sheraton around noon to meet Jack for check-in (12:30). Indus late lunch 2:00 PM, Bangkok (Sukhumvit Soi 26, Phrom Phong BTS). Chope 2SGJS9BXH4WX. Afternoon: maybe ICONSIAM, then back to the Sheraton to rest or nap if needed. Evening, around 18:00: JODD Fairs night market, Bangkok — PLANNED, walk-in. NEW LOCATION: JODD Fairs Ratchada, Ratchadaphisek Road beside Big C Place Ratchadaphisek (Din Daeng / Huai Khwang), 3-minute walk from MRT Thailand Cultural Centre Exit 4. Open daily 17:00–01:00, about 800 stalls. About 30–40 min from the Sheraton by Grab. Note: the old site behind Central Rama 9 closed in January 2025 and some maps still show it, so check the pin says Ratchadaphisek / Thailand Cultural Centre. Halal flag: the famous Leng Saap 'volcano ribs' are pork and beer is everywhere; look for halal-signed stalls.</td></tr>
+<tr id="day-mon-11"><td>Mon 11</td><td>Bangkok</td><td>ICONSIAM or one temple. Last Bangkok night. Maybe: LABX beauty clinic, Siam Square One, 6th floor, Bangkok. Nearest transit: BTS Siam. Tentative (might visit at some point). Wat Arun (the only temple planned): from the Sheraton's Si Phraya pier take the Chao Phraya Express boat to Tha Tien pier, then the short cross-river ferry to Wat Arun (two boats). The Riverside Faraya halal dinner cruise on Jan 11: not planned for now.</td></tr>
+<tr id="day-tue-12"><td>Tue 12</td><td id="chiang-mai">Chiang Mai</td><td>TG106. Check in Phra Singh Village. <a class="n" href="#pic2">2</a></td></tr>
+<tr id="day-wed-13"><td>Wed 13</td><td>Chiang Mai</td><td>Balloon confirmed. Ref 20261005-6ac3d8d8c53f6. Pickup ~5:30. <a class="n" href="#pic3">3</a> Chom Cafe lunch 1:30 PM (Mae Hia, ~20-30 min Grab).</td></tr>
+<tr id="day-thu-14"><td>Thu 14</td><td>Chiang Mai</td><td>Doi Suthep, cooking class, or couples spa.</td></tr>
+<tr id="day-fri-15"><td>Fri 15</td><td id="krabi">Avani</td><td>FD3076 to Krabi. Check in. Hong Islands request already sent; wait for confirmation.</td></tr>
+<tr id="day-sat-16"><td>Sat 16</td><td>Avani</td><td>Railay by longtail. <a class="n" href="#pic4">4</a></td></tr>
+<tr id="day-sun-17"><td>Sun 17</td><td>Avani</td><td>Hong Islands, <a href="https://krabiboattour.com/ao-nang-hong-islands-full-day-tour-with-lunch-and-360-view/">GR Rungtawan speedboat group tour</a>. BOOKING REQUESTED / NOT CONFIRMED. THB 1,600 per person plus THB 300 per person park fee. Halal buffet lunch. No alcohol allowed. <a class="n" href="#pic5">5</a></td></tr>
+<tr id="day-mon-18"><td>Mon 18</td><td>Avani</td><td>Full-day private Phi Phi Islands speedboat with <a href="https://www.krabicastawaytours.com/phi-phi-islands-trip">Krabi Castaway Tours</a>. BOOKING REQUESTED / NOT CONFIRMED. Email request sent 22 Dec 2026. No confirmation number yet. Hotel pickup 08:00 from Avani+ Ao Nang Cliff, back about 15:00. Stops: Maya Bay at about 09:00 (no swimming), Pileh Lagoon, Viking Cave, Monkey Beach, snorkeling at Loh Samah Bay with a picnic lunch, Bamboo Island. From THB 17,000 per couple (about USD 497 / PKR 137,510), national park fees included. Halal lunch requested: no pork and no alcohol. Contact: info@krabicastaway.com, +66 92 843 8557. Beach or hotel spa if time after return.</td></tr>
+<tr id="day-tue-19"><td>Tue 19</td><td>Avani</td><td>Buffer. Pack.</td></tr>
+<tr id="day-wed-20"><td>Wed 20</td><td id="phuket">Ayara</td><td>Boat 11:30, Rassada 12:30, Grab 35–50 min. <a class="n" href="#pic6">6</a></td></tr>
+<tr id="day-thu-21"><td>Thu 21</td><td>Ayara</td><td><a href="https://reservation.phuketmountain-elephantcare.com/">Phuket Mountain Elephant Care</a>, Fun Program. Not booked yet. The Jan 21 elephant program is still being decided.</td></tr>
+<tr id="day-fri-22"><td>Fri 22</td><td>Ayara</td><td>Massage. Pack. Book the airport Grab. ~16:00–19:00 <a href="https://www.google.com/maps/search/?api=1&query=Cafe+Phuket+Viewpoint+255+Phrabaramee+Rd+Patong">Cafe Phuket Viewpoint</a>, Phuket — sunset cafe. PLANNED, walk-in. No reservation needed. 255 Phrabaramee Rd, Patong, Kathu, Phuket 83150 (coast road between Kamala and Patong, about 15 min by Grab from Ayara Kamala). Open daily 10:30–19:30; sunset around 18:20. Arrive before 16:00 for the lower sunset terrace. Cash only. Minimum 1 food + 1 drink per person (or a 200–300 THB seat fee). Drinks about 150–400 THB, food 250–500 THB. Swing photo about 100 THB. Halal flag: not halal and serves cocktails; stick to coffee, mocktails, smoothies and the vegetarian/vegan or seafood dishes.</td></tr>
+<tr id="day-sat-23"><td>Sat 23</td><td>Home</td><td>35–45 min to HKT. TG208 13:40, TG345 18:25 to LHE.</td></tr>
 </table></div>
-<h2>Pictures</h2>
+<div class="sec" id="pictures"><h2>Pictures</h2><a class="top" href="#index">Back to top</a></div>
 <figure id="pic1"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Chao_Phraya_River_Bangkok.jpg/1280px-Chao_Phraya_River_Bangkok.jpg" alt="Chao Phraya river in daylight" /><figcaption>1 — Chao Phraya, Sheraton river-view king. Conf 90355825.</figcaption></figure>
 <figure id="pic2"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Wat_Chedi_Luang%2C_Buddhist_temple%2C_Chiang_Mai%2C_Thailand.jpg/1280px-Wat_Chedi_Luang%2C_Buddhist_temple%2C_Chiang_Mai%2C_Thailand.jpg" alt="Wat Chedi Luang" /><figcaption>2 — Wat Chedi Luang, a walk from Phra Singh Village.</figcaption></figure>
 <figure id="pic3"><img src="https://images.unsplash.com/photo-1507608616759-54f48f0af0ee?auto=format&fit=crop&w=1200&q=70" alt="Hot air balloon" /><figcaption>3 — Dawn balloon, 13 Jan. Ref 20261005-6ac3d8d8c53f6.</figcaption></figure>
 <figure id="pic4"><img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=1200&q=70" alt="Railay" /><figcaption>4 — Railay, longtail from the Avani pier.</figcaption></figure>
 <figure id="pic5"><img src="https://images.unsplash.com/photo-1537956965359-7573183d1f57?auto=format&fit=crop&w=1200&q=70" alt="Andaman islands" /><figcaption>5 — Hong Islands, 17 Jan. GR Rungtawan speedboat group tour, booking requested / not confirmed.</figcaption></figure>
 <figure id="pic6"><img src="https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?auto=format&fit=crop&w=1200&q=70" alt="Phuket coast" /><figcaption>6 — Kamala coast, below Ayara.</figcaption></figure>
-<h2 id="shopping">Shopping & places of interest</h2>
-<div class="card">
+<div class="sec"><h2 id="shopping">Shopping & places of interest</h2><a class="top" href="#index">Back to top</a></div>
+<div class="card" id="shop-bangkok">
 <p><strong>ICONSIAM — Bangkok</strong> (Mon 11 Jan). Floors checked against the ICONSIAM directory and brand sites in Dec 2026. Stock changes, so call ahead for specific items.</p>
 <p><strong>Beauty: Flower Knows</strong></p>
 <p><strong>Beautrium, M floor, unit M05.</strong> Official Flower Knows Thailand partner, 7 branches nationwide. Best in-mall bet. Daily 10:00–22:00. <a href="https://thebeautrium.com/store_locations">Beautrium stores</a> · <a href="https://www.google.com/maps/search/?api=1&query=BEAUTRIUM+ICONSIAM+Bangkok">Map</a></p>
@@ -130,7 +194,7 @@ figcaption{font-size:.85rem;color:#57534e;margin-top:.35rem}
 <p><strong>Sun 10 Jan, evening around 18:00: JODD Fairs night market, Bangkok — PLANNED, walk-in.</strong> NEW LOCATION: JODD Fairs Ratchada, Ratchadaphisek Road beside Big C Place Ratchadaphisek (Din Daeng / Huai Khwang), 3-minute walk from MRT Thailand Cultural Centre Exit 4. Open daily 17:00–01:00, about 800 stalls. About 30–40 min from the Sheraton by Grab. Note: the old site behind Central Rama 9 closed in January 2025 and some maps still show it, so check the pin says Ratchadaphisek / Thailand Cultural Centre. <strong>Halal flag:</strong> the famous Leng Saap 'volcano ribs' are pork and beer is everywhere; look for halal-signed stalls. <a href="https://www.google.com/maps/search/?api=1&query=JODD+Fairs+Ratchada+Ratchadaphisek+Thailand+Cultural+Centre">Map</a></p>
 <p><strong>Mon 11 Jan.</strong> Maybe: LABX beauty clinic, Siam Square One, 6th floor, Bangkok. Nearest transit: BTS Siam. Tentative (might visit at some point). <a href="https://labxclinic.com/en/contact-us/">LABX</a> · <a href="https://www.google.com/maps/search/?api=1&query=LABX+Clinic+Siam+Square+One+6th+floor+Bangkok">Map</a>. Wat Arun (the only temple planned): from the Sheraton's Si Phraya pier take the Chao Phraya Express boat to Tha Tien pier, then the short cross-river ferry to Wat Arun (two boats). The Riverside Faraya halal dinner cruise on Jan 11: not planned for now.</p>
 </div>
-<div class="card">
+<div class="card" id="shop-chiang-mai">
 <p><strong>Chiang Mai — malls</strong> (Jan 12–15, from Phra Singh Village in the Old City)</p>
 <p><strong>Pick: <a href="https://mayashoppingcenter.com/en/">MAYA Lifestyle Shopping Center</a> — Chiang Mai.</strong> The big modern mall at the north end of Nimmanhaemin Road, Huay Kaew Road. Daily 10:00–22:00 (JNTO). About 3 km north of the Old City, roughly 10–15 min by Grab (our estimate). <a href="https://www.google.com/maps/search/?api=1&query=MAYA+Lifestyle+Shopping+Center+Chiang+Mai">Map</a></p>
 <p><strong>Runner-up: <a href="https://www.onenimman.com/en/contact-us/">One Nimman</a> — Chiang Mai.</strong> Open-air shopping, crafts and cafés on Nimmanhaemin Soi 1. Daily 11:00–21:00; its night market zone stays open until 22:00. Next to MAYA. <a href="https://www.google.com/maps/search/?api=1&query=One+Nimman+Chiang+Mai">Map</a></p>
@@ -141,7 +205,7 @@ figcaption{font-size:.85rem;color:#57534e;margin-top:.35rem}
 <p><strong>Runner-up: Kad Ban Hor (Friday Yunnan Market) — Chiang Mai.</strong> Weekly Friday market of the Yunnanese Muslim community, held at the Plearn Market side of Chang Klan Road near the Night Bazaar since 2025. Falls on <strong>Fri 15 Jan</strong>, your last morning in Chiang Mai before FD3076 to Krabi; Friday is also when the lane by the mosque holds its midday street fair. Hours unpublished, so unverified. <a href="https://www.google.com/maps/search/?api=1&query=Kad+Ban+Hor+Friday+Market+Chiang+Mai">Map</a></p>
 <p>The famous walking streets don't fall on your dates: the Sunday Walking Street on Ratchadamnoen Road (Sundays about 17:00–22:00) and the Saturday Walking Street on Wualai Road (Saturdays about 17:00–22:00). <strong>Skip:</strong> Chang Phuak Gate night market (nightly, about 17:00–24:00) is known for its braised pork leg stall and is pork-heavy.</p>
 </div>
-<div class="card">
+<div class="card" id="shop-krabi">
 <p><strong>Krabi — malls</strong> (Jan 15–20, from Avani Ao Nang Cliff, Ao Nang)</p>
 <p><strong>Pick: <a href="https://www.centralkrabi.com/en">Central Krabi</a> — Krabi.</strong> Krabi's main mall, opened Oct 2025 on Highway 4 in Krabi Yai, with 300+ brands, Tops supermarket and a cinema. Daily 10:00–21:00 (JNTO). About 25–30 min by road from Ao Nang. <a href="https://www.google.com/maps/search/?api=1&query=Central+Krabi">Map</a></p>
 <p><strong>Runner-up: Vogue Shopping Center — Krabi.</strong> Older department store on Maharaj Road in Krabi Town, with a supermarket and everyday goods. Daily 10:00–21:00. About 18 km from Ao Nang. The weekend Walking Street sets up beside it. <a href="https://www.google.com/maps/search/?api=1&query=Vogue+Shopping+Center+Krabi+Town">Map</a></p>
@@ -151,7 +215,7 @@ figcaption{font-size:.85rem;color:#57534e;margin-top:.35rem}
 <p><strong>Pick: Krabi Town Walking Street — Krabi.</strong> Weekend night market on Soi Maharaj 8, Fri–Sun about 17:00–22:00: street food, crafts, batik and a music stage. Falls on <strong>Fri 15, Sat 16 and Sun 17 Jan</strong>. About 20–30 min from Ao Nang; songthaews back thin out after 18:00, so plan the ride home. <strong>Halal:</strong> Krabi Town is largely Muslim and many stalls have halal options; look for Muslim vendors and ask. No real bar scene. <a href="https://www.google.com/maps/search/?api=1&query=Krabi+Town+Walking+Street+Soi+Maharaj+8">Map</a></p>
 <p><strong>Runner-up: Ao Nang Landmark Night Market — Krabi.</strong> Nightly, 17:00–23:00, opposite Nopparat Thara Beach beside the Landmark complex, about 2 km up Beach Road from mid-Ao Nang. Mostly food, plus clothes and souvenirs. <strong>Halal:</strong> halal food stalls are reported. <strong>Flag:</strong> pork skewers are sold, and there is a beer zone by the bar, so check where you sit. <a href="https://www.google.com/maps/search/?api=1&query=Ao+Nang+Landmark+Night+Market">Map</a></p>
 </div>
-<div class="card">
+<div class="card" id="shop-phuket">
 <p><strong>Phuket — planned stop</strong> (Fri 22 Jan, free day before departure)</p>
 <p><strong>~16:00–19:00 Cafe Phuket Viewpoint, Phuket — sunset cafe. PLANNED, walk-in.</strong> No reservation needed. 255 Phrabaramee Rd, Patong, Kathu, Phuket 83150 (coast road between Kamala and Patong, about 15 min by Grab from Ayara Kamala). Open daily 10:30–19:30; sunset around 18:20. Arrive before 16:00 for the lower sunset terrace. Cash only. Minimum 1 food + 1 drink per person (or a 200–300 THB seat fee). Drinks about 150–400 THB, food 250–500 THB. Swing photo about 100 THB. <strong>Halal flag:</strong> not halal and serves cocktails; stick to coffee, mocktails, smoothies and the vegetarian/vegan or seafood dishes. <a href="https://www.google.com/maps/search/?api=1&query=Cafe+Phuket+Viewpoint+255+Phrabaramee+Rd+Patong">Map</a></p>
 <p>The Jan 21 elephant program is still being decided.</p>
