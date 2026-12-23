@@ -16,7 +16,7 @@ h2{color:#134e4a;font-size:1.2rem;margin:.9rem 0 .45rem}
 .sec h2{margin:.9rem 0 .45rem;flex:1 1 auto;min-width:0}
 a.top{flex:0 0 auto;white-space:nowrap;font-size:.75rem;line-height:1.2;color:#134e4a;text-decoration:none;border:1px solid #134e4a;border-radius:999px;padding:.22rem .55rem;background:#fff}
 a.top:hover,a.top:focus{background:#134e4a;color:#fff}
-#index,#booked,#booking-requested,#flights,#sleep,#move,#days,#pictures,#potential,#shopping,#bangkok,#chiang-mai,#krabi,#phuket,#shop-bangkok,#shop-chiang-mai,#shop-krabi,#shop-phuket,#potential-chiang-mai,[id^="day-"],[id^="pic"]{scroll-margin-top:12px}
+#index,#booked,#booking-requested,#flights,#sleep,#move,#days,#timeline,#pictures,#potential,#shopping,#bangkok,#chiang-mai,#krabi,#phuket,#shop-bangkok,#shop-chiang-mai,#shop-krabi,#shop-phuket,#potential-chiang-mai,[id^="day-"],[id^="pic"]{scroll-margin-top:12px}
 .toc{margin:.2rem 0 0;padding-left:1.15rem}
 .toc li{margin:.18rem 0}
 .toc ul{margin:.15rem 0 .35rem;padding-left:1.1rem}
@@ -35,6 +35,38 @@ td,th{text-align:left;padding:.4rem .3rem;border-bottom:1px solid #e7e0d6;vertic
 figure{margin:0 0 1.2rem;scroll-margin-top:12px}
 figure img{width:100%;height:220px;object-fit:cover;border-radius:12px;display:block}
 figcaption{font-size:.85rem;color:#57534e;margin-top:.35rem}
+.tl-note{margin:.2rem 0 .6rem;color:#57534e;font-size:.9rem}
+.tl-legend{display:flex;flex-wrap:wrap;gap:.4rem .7rem;margin:0 0 .7rem;font-size:.8rem}
+.tl-legend span{display:inline-flex;align-items:center;gap:.3rem}
+.tl-swatch{width:.85rem;height:.85rem;border-radius:4px;display:inline-block}
+.tl-swatch.booked{background:#134e4a}
+.tl-swatch.planned{background:repeating-linear-gradient(135deg,#fff,#fff 3px,#d6d3d1 3px,#d6d3d1 6px);border:1.5px solid #78716c}
+.tl-scroll{--tl-label:7.4rem;overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid #e7e0d6;border-radius:12px;background:#fff}
+.tl-grid{position:relative;min-width:max-content}
+.tl-hours,.tl-row{display:flex;align-items:stretch}
+.tl-hours{position:sticky;top:0;z-index:3;background:#faf7f2;border-bottom:1px solid #e7e0d6}
+.tl-label{position:sticky;left:0;z-index:2;flex:0 0 var(--tl-label);width:var(--tl-label);background:#fff;border-right:1px solid #e7e0d6;padding:.35rem .4rem;font-size:.75rem;line-height:1.25}
+.tl-hours .tl-label{background:#faf7f2;z-index:4}
+.tl-track{position:relative;min-height:3.4rem;background-image:linear-gradient(to right,#efeae3 1px,transparent 1px);background-size:var(--tl-hour) 100%}
+.tl-hourlab{flex:0 0 var(--tl-hour);width:var(--tl-hour);font-size:.68rem;color:#57534e;padding:.25rem 0 .25rem .15rem}
+.tl-row{border-bottom:1px solid #f0ebe3}
+.tl-row.city-start{border-top:2px solid #d6d3d1}
+.tl-block{position:absolute;height:3.15rem;border-radius:8px;padding:.18rem .32rem;overflow:hidden;color:#fff;font:600 .66rem/1.15 Georgia,serif;text-align:left;cursor:pointer;border:0}
+.tl-block span,.tl-block small{display:block}
+.tl-block small{font-weight:400;opacity:.92;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tl-block.planned,.tl-block.pending{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.18),rgba(255,255,255,.18) 4px,transparent 4px,transparent 8px);border:1.5px dashed currentColor;color:inherit}
+.tl-block.planned{color:#1c1917}
+.tl-empty{display:inline-block;margin:.95rem 0 0 .5rem;color:#a8a29e;font-size:.75rem}
+.tl-pop{position:fixed;z-index:20;max-width:min(22rem,calc(100vw - 1.5rem));background:#fff;border:1px solid #e7e0d6;border-radius:12px;padding:.7rem .8rem;box-shadow:0 8px 24px rgba(28,25,23,.16);font-size:.85rem}
+.tl-pop[hidden]{display:none}
+.tl-pop h3{margin:0 0 .25rem;font-size:.95rem;color:#134e4a}
+.tl-pop p{margin:.2rem 0}
+.tl-pop button{margin-top:.4rem;border:1px solid #134e4a;background:#fff;color:#134e4a;border-radius:999px;padding:.15rem .55rem;font:inherit}
+@media (max-width:520px){
+.tl-scroll{--tl-label:6.2rem}
+.tl-label{font-size:.7rem}
+.tl-block{font-size:.64rem}
+}
 </style>
 </head>
 <body id="top">
@@ -78,6 +110,7 @@ figcaption{font-size:.85rem;color:#57534e;margin-top:.35rem}
 </ul></li>
 <li><a href="#day-sat-23">Sat 23 — Home</a></li>
 </ul></li>
+<li><a href="#timeline">Timeline</a></li>
 <li><a href="#pictures">Pictures</a></li>
 <li><a href="#potential">Potential places of interest</a>
 <ul>
@@ -165,6 +198,13 @@ figcaption{font-size:.85rem;color:#57534e;margin-top:.35rem}
 <tr id="day-fri-22"><td>Fri 22</td><td>Ayara</td><td>Massage. Pack. Book the airport Grab. ~16:00–19:00 <a href="https://www.google.com/maps/search/?api=1&query=Cafe+Phuket+Viewpoint+255+Phrabaramee+Rd+Patong">Cafe Phuket Viewpoint</a>, Phuket — sunset cafe. PLANNED, walk-in. No reservation needed. 255 Phrabaramee Rd, Patong, Kathu, Phuket 83150 (coast road between Kamala and Patong, about 15 min by Grab from Ayara Kamala). Open daily 10:30–19:30; sunset around 18:20. Arrive before 16:00 for the lower sunset terrace. Cash only. Minimum 1 food + 1 drink per person (or a 200–300 THB seat fee). Drinks about 150–400 THB, food 250–500 THB. Swing photo about 100 THB. Halal flag: not halal and serves cocktails; stick to coffee, mocktails, smoothies and the vegetarian/vegan or seafood dishes.</td></tr>
 <tr id="day-sat-23"><td>Sat 23</td><td>Home</td><td>35–45 min to HKT. TG208 13:40, TG345 18:25 to LHE.</td></tr>
 </table></div>
+<div class="sec" id="timeline"><h2>Timeline</h2><a class="top" href="#index">Back to top</a></div>
+<div class="card">
+<p class="tl-note">Timed items from the day-by-day plan. Scroll sideways for the hours. Tap a block for the full detail. Solid blocks are booked; outlined blocks are planned or still pending.</p>
+<div class="tl-legend" id="tl-legend"></div>
+<div class="tl-scroll" id="tl-scroll" tabindex="0" aria-label="Trip timeline, scroll sideways for later hours"></div>
+</div>
+<div class="tl-pop" id="tl-pop" hidden role="dialog" aria-modal="true" aria-labelledby="tl-pop-title"></div>
 <div class="sec" id="pictures"><h2>Pictures</h2><a class="top" href="#index">Back to top</a></div>
 <figure id="pic1"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Chao_Phraya_River_Bangkok.jpg/1280px-Chao_Phraya_River_Bangkok.jpg" alt="Chao Phraya river in daylight" /><figcaption>1 — Chao Phraya, Sheraton river-view king. Conf 90355825.</figcaption></figure>
 <figure id="pic2"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Wat_Chedi_Luang%2C_Buddhist_temple%2C_Chiang_Mai%2C_Thailand.jpg/1280px-Wat_Chedi_Luang%2C_Buddhist_temple%2C_Chiang_Mai%2C_Thailand.jpg" alt="Wat Chedi Luang" /><figcaption>2 — Wat Chedi Luang, a walk from Phra Singh Village.</figcaption></figure>
@@ -261,5 +301,186 @@ figcaption{font-size:.85rem;color:#57534e;margin-top:.35rem}
 <p>Flower Knows partner status and branch counts are from our notes and are unverified.</p>
 </div>
 </div>
+<script>
+/* Timeline data sits next to the day-by-day schedule. Times are only those stated on this page. */
+const TL_START = 5 * 60;
+const TL_END = 24 * 60;
+const TL_HOUR = 64;
+const TL_CITIES = {
+  bangkok: {name: "Bangkok", color: "#0f766e"},
+  chiangmai: {name: "Chiang Mai", color: "#b45309"},
+  krabi: {name: "Krabi", color: "#1d4ed8"},
+  phuket: {name: "Phuket", color: "#be185d"},
+  travel: {name: "Travel", color: "#44403c"}
+};
+const TL_DAYS = [
+  {id: "sat-9", label: "Sat 9 · On the plane", city: "travel", items: []},
+  {id: "sun-10", label: "Sun 10 · Bangkok", city: "bangkok", items: [
+    {title: "TG346 lands", start: 5*60+10, end: 5*60+40, time: "05:10", city: "bangkok", status: "planned", place: "Bangkok airport, Bangkok", ref: "Thai TG346. Lands BKK 05:10 on 10 Jan.", detail: "Out of the airport around 06:30–07:00."},
+    {title: "Leave airport", start: 6*60+30, end: 7*60, time: "~06:30", timeFull: "around 06:30–07:00, approx.", city: "bangkok", status: "planned", approx: true, place: "Bangkok airport, Bangkok", ref: "Planned", detail: "Out of the airport around 06:30–07:00."},
+    {title: "Sheraton bag drop", start: 7*60+30, end: 8*60, time: "~07:30", timeFull: "around 07:30–08:00, approx.", city: "bangkok", status: "booked", approx: true, place: "Royal Orchid Sheraton, Bangkok", ref: "Confirmation 90355825", detail: "Bag drop around 07:30–08:00. Early check-in requested for the 6–7 AM landing."},
+    {title: "Health Land", start: 9*60+15, end: 11*60+30, time: "09:30–11:30", timeFull: "Arrive 09:15 · 09:30–11:30", city: "bangkok", status: "booked", place: "Health Land Sathorn, Bangkok", ref: "Confirmed, paid. Booking 08-20261222-0011", detail: "Foot massage 120 min each. 120 North Sathorn Rd, Silom, Bang Rak, Bangkok 10500."},
+    {title: "Sheraton check-in", start: 12*60+30, end: 13*60, time: "12:30", city: "bangkok", status: "booked", place: "Royal Orchid Sheraton, Bangkok", ref: "Confirmation 90355825", detail: "Back to the Sheraton around noon to meet Jack for check-in (12:30)."},
+    {title: "Indus lunch", start: 14*60, end: 15*60, time: "2:00 PM", city: "bangkok", status: "booked", place: "Indus, Bangkok", ref: "Confirmed. Chope 2SGJS9BXH4WX", detail: "Late lunch, 4 people. 71 Sukhumvit Soi 26 (Phrom Phong BTS). Halal-certified Indian, Michelin-listed."},
+    {title: "JODD Fairs", start: 18*60, end: 19*60+30, time: "~18:00", timeFull: "around 18:00, approx.", city: "bangkok", status: "planned", approx: true, place: "JODD Fairs Ratchada, Bangkok", ref: "PLANNED, walk-in", detail: "Ratchadaphisek Road beside Big C Place Ratchadaphisek. Open daily 17:00–01:00. About 30–40 min from the Sheraton by Grab. Halal flag: the famous Leng Saap 'volcano ribs' are pork and beer is everywhere; look for halal-signed stalls."}
+  ]},
+  {id: "mon-11", label: "Mon 11 · Bangkok", city: "bangkok", items: [
+    {title: "Feast breakfast", start: 9*60, end: 10*60+15, time: "~9:00", timeFull: "~9:00, leave ~10:15, approx.", city: "bangkok", status: "planned", approx: true, place: "Feast, Royal Orchid Sheraton, Bangkok", ref: "Suggested times", detail: "Served 6:30–10:30 AM. Suggest eating ~9:00 and leaving by ~10:15."},
+    {title: "FootCare", start: 11*60, end: 12*60, time: "11:00 AM", city: "bangkok", status: "pending", place: "FootCare Clinic, Bangkok", ref: "Requested. Booking ref VR-GVKDZ6G5. Awaiting clinic confirmation", detail: "Dr. Cherdpong. 15-17 Prachathipatai Rd, Ban Phan Thom, Phra Nakhon, Bangkok 10200. For Adeel: callus removal, custom insoles, self-care advice. Bring the shoes worn most."},
+    {title: "LABX", start: 13*60, end: 14*60, time: "1:00 PM", timeFull: "1:00 PM (asked to move to 1:30 PM, awaiting LABX reply)", city: "bangkok", status: "pending", place: "LABX Clinic, Siam Square One, 6th floor, Bangkok", ref: "1 PM agreed on Instagram; awaiting LABX reply on 1:30 PM. Appointment not yet confirmed", detail: "Nanofacial for Khadija. Near BTS Siam. Clinic hours 11:30 AM–7:00 PM. Deposit (if any) not yet confirmed."}
+  ]},
+  {id: "tue-12", label: "Tue 12 · Chiang Mai", city: "chiangmai", items: []},
+  {id: "wed-13", label: "Wed 13 · Chiang Mai", city: "chiangmai", items: [
+    {title: "Balloon pickup", start: 5*60+30, end: 6*60+15, time: "~5:30", timeFull: "~5:30, approx.", city: "chiangmai", status: "booked", approx: true, place: "Phra Singh Village, Chiang Mai", ref: "Confirmed. Ref 20261005-6ac3d8d8c53f6", detail: "Pickup from Phra Singh Village, normally 5:30 AM. Exact time confirmed the day before."},
+    {title: "Chom Cafe", start: 13*60+30, end: 14*60+30, time: "1:30 PM", city: "chiangmai", status: "booked", place: "Chom Cafe, Chiang Mai", ref: "Confirmed. AutoReserve 5512304", detail: "Lunch, 2 people. Mae Hia, about 20–30 min by Grab. Table only."}
+  ]},
+  {id: "thu-14", label: "Thu 14 · Chiang Mai", city: "chiangmai", items: []},
+  {id: "fri-15", label: "Fri 15 · Krabi", city: "krabi", items: []},
+  {id: "sat-16", label: "Sat 16 · Krabi", city: "krabi", items: []},
+  {id: "sun-17", label: "Sun 17 · Krabi", city: "krabi", items: [
+    {title: "Hong Islands pickup", start: 8*60, end: 8*60+30, time: "08:00–08:30", city: "krabi", status: "booked", place: "Avani Ao Nang Cliff lobby, Krabi", ref: "Booked. GetYourGuide GYGX7M2H7QXX. PIN tpmbQUH#", detail: "Be ready in the hotel lobby by 08:00. Exact pickup time to be confirmed; provider contacts 1–2 days before (Jan 15–16)."},
+    {title: "Hong Islands tour", start: 9*60, end: 10*60, time: "from 9:00", timeFull: "Starts 9:00 AM", city: "krabi", status: "booked", place: "Hong Islands, Krabi", ref: "Booked. GetYourGuide GYGX7M2H7QXX", detail: "High-speed catamaran, GR Rungtawan. Halal buffet lunch; operator confirmed on WhatsApp that the lunch is halal. No alcohol on board. End time is not listed. Drop-off back at the same hotel."}
+  ]},
+  {id: "mon-18", label: "Mon 18 · Krabi", city: "krabi", items: [
+    {title: "Leave Avani", start: 7*60+20, end: 7*60+45, time: "~7:20", timeFull: "about 7:20, approx.", city: "krabi", status: "booked", approx: true, place: "Avani+ Ao Nang Cliff, Krabi", ref: "Booked. GetYourGuide GYGBLG7LF524", detail: "Leave by about 7:20 and eat breakfast at the hotel first. King Kitchen opens at 11 AM."},
+    {title: "Phi Phi pickup", start: 7*60+45, end: 8*60, time: "7:45 AM", city: "krabi", status: "booked", place: "King Kitchen, 876 Ao Nang, Krabi", ref: "Booked. GetYourGuide GYGBLG7LF524. PIN W62G1BL5", detail: "Meet outside Krabi Resort, in front of King Kitchen, beside the King sign."},
+    {title: "Phi Phi tour", start: 8*60, end: 15*60+30, time: "8:00–15:30", timeFull: "8:00 AM–about 3:30 PM", city: "krabi", status: "booked", place: "Phi Phi, Krabi", ref: "Booked. Thalassa Tour. GYGBLG7LF524", detail: "Speedboat, max 17. Early Maya Bay, Pileh Lagoon, snorkeling, Thai buffet lunch. Lunch can be adapted; ask the guide for halal. Drop-off free to any Ao Nang hotel."}
+  ]},
+  {id: "tue-19", label: "Tue 19 · Krabi", city: "krabi", items: []},
+  {id: "wed-20", label: "Wed 20 · Krabi to Phuket", city: "phuket", items: [
+    {title: "Ferry check-in", start: 10*60+45, end: 11*60+15, time: "10:45", timeFull: "10:45, closes 11:15", city: "krabi", status: "booked", place: "Nopparat Thara Beach pier, Krabi", ref: "Booked. PF168589", detail: "Bundhaya Speed Boat. Check-in at 10:45 (45 min before); check-in closes 11:15."},
+    {title: "Bundhaya boat", start: 11*60+30, end: 12*60+30, time: "11:30–12:30", city: "phuket", status: "booked", place: "Krabi to Rassada Pier, Phuket", ref: "Booked, paid. PF168589 via PhuketFerry.com", detail: "Departs 11:30, arrives 12:30. Economy, 2 adults. Luggage 30 kg."},
+    {title: "Grab to Ayara", start: 12*60+30, end: 13*60+20, time: "35–50 min", timeFull: "after 12:30, 35–50 min", city: "phuket", status: "planned", place: "Rassada Pier to Ayara Kamala, Phuket", ref: "After the booked boat", detail: "Grab from Rassada Pier to Ayara Kamala (Phuket), 25 km, 35–50 min."}
+  ]},
+  {id: "thu-21", label: "Thu 21 · Phuket", city: "phuket", items: []},
+  {id: "fri-22", label: "Fri 22 · Phuket", city: "phuket", items: [
+    {title: "Viewpoint cafe", start: 16*60, end: 19*60, time: "~16:00–19:00", city: "phuket", status: "planned", approx: true, place: "Cafe Phuket Viewpoint, Phuket", ref: "PLANNED, walk-in", detail: "255 Phrabaramee Rd, Patong. About 15 min by Grab from Ayara Kamala. Sunset around 18:20. Arrive before 16:00 for the lower terrace. Halal flag: not halal and serves cocktails; stick to coffee, mocktails, smoothies and the vegetarian/vegan or seafood dishes."}
+  ]},
+  {id: "sat-23", label: "Sat 23 · Home", city: "travel", items: [
+    {title: "Leave for HKT", start: 11*60+10, end: 11*60+55, time: "~11:10", timeFull: "about 11:10", city: "phuket", status: "planned", approx: true, place: "Ayara Kamala to HKT, Phuket", ref: "Planned", detail: "35–45 min to HKT. Leave 2.5 hours before TG208 (13:40), about 11:10."},
+    {title: "TG208", start: 13*60+40, end: 15*60+10, time: "13:40–15:10", city: "phuket", status: "planned", place: "HKT to BKK, Phuket then Bangkok", ref: "Thai TG208", detail: "TG208 13:40, land BKK 15:10. 3h15 layover."},
+    {title: "TG345", start: 18*60+25, end: 21*60+40, time: "18:25–21:40", city: "travel", status: "planned", place: "BKK to LHE", ref: "Thai TG345", detail: "TG345 18:25 → LHE 21:40."}
+  ]}
+];
+
+(function () {
+  const scroll = document.getElementById("tl-scroll");
+  const legend = document.getElementById("tl-legend");
+  const pop = document.getElementById("tl-pop");
+  if (!scroll || !legend || !pop) return;
+  document.documentElement.style.setProperty("--tl-hour", TL_HOUR + "px");
+  const hours = (TL_END - TL_START) / 60;
+  const trackW = hours * TL_HOUR;
+
+  legend.innerHTML = Object.keys(TL_CITIES).map(function (key) {
+    const c = TL_CITIES[key];
+    return '<span><i class="tl-swatch" style="background:' + c.color + '"></i>' + c.name + "</span>";
+  }).join("") + '<span><i class="tl-swatch booked"></i>Booked</span><span><i class="tl-swatch planned"></i>Planned or pending</span>';
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (ch) {
+      return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[ch];
+    });
+  }
+  function leftPx(min) {
+    return ((Math.max(min, TL_START) - TL_START) / 60) * TL_HOUR;
+  }
+  function widthPx(start, end) {
+    const a = Math.max(start, TL_START);
+    const b = Math.min(end, TL_END);
+    return Math.max(((b - a) / 60) * TL_HOUR, 58);
+  }
+  function lanesFor(items) {
+    const placed = items.map(function (item, idx) {
+      return {idx: idx, start: item.start, visualEnd: item.start + (widthPx(item.start, item.end) / TL_HOUR) * 60};
+    }).sort(function (a, b) { return a.start - b.start; });
+    const laneEnds = [];
+    const laneOf = [];
+    placed.forEach(function (p) {
+      let lane = laneEnds.findIndex(function (end) { return end <= p.start; });
+      if (lane < 0) { lane = laneEnds.length; laneEnds.push(0); }
+      laneEnds[lane] = p.visualEnd;
+      laneOf[p.idx] = lane;
+    });
+    return {laneOf: laneOf, count: Math.max(laneEnds.length, 1)};
+  }
+
+  let html = '<div class="tl-grid">';
+  html += '<div class="tl-hours"><div class="tl-label">Day</div>';
+  for (let h = 5; h <= 23; h++) html += '<div class="tl-hourlab">' + String(h).padStart(2, "0") + ":00</div>";
+  html += "</div>";
+  let prevCity = "";
+  TL_DAYS.forEach(function (day) {
+    const split = day.city !== prevCity ? " city-start" : "";
+    prevCity = day.city;
+    const lanes = lanesFor(day.items);
+    const trackH = Math.max(3.6, lanes.count * 3.35 + 0.3);
+    html += '<div class="tl-row' + split + '"><div class="tl-label">' + esc(day.label) + '</div><div class="tl-track" style="width:' + trackW + 'px;height:' + trackH + 'rem">';
+    if (!day.items.length) html += '<div class="tl-empty">No timed items on the page</div>';
+    day.items.forEach(function (item, idx) {
+      const city = TL_CITIES[item.city] || TL_CITIES.travel;
+      const planned = item.status !== "booked";
+      const top = 0.22 + (lanes.laneOf[idx] || 0) * 3.35;
+      const style = "top:" + top + "rem;left:" + leftPx(item.start) + "px;width:" + widthPx(item.start, item.end) + "px;" + (planned ? "background:" + city.color + "22;border-color:" + city.color + ";color:" + city.color : "background:" + city.color);
+      html += '<button type="button" class="tl-block ' + esc(item.status) + '" style="' + style + '" data-day="' + esc(day.id) + '" data-idx="' + idx + '"><span>' + esc(item.title) + "</span><small>" + esc(item.time) + "</small></button>";
+    });
+    html += "</div></div>";
+  });
+  html += "</div>";
+  scroll.innerHTML = html;
+
+  function pinLabels() {
+    const label = scroll.querySelector(".tl-label");
+    const labelW = label ? label.getBoundingClientRect().width : 0;
+    const pinX = scroll.getBoundingClientRect().left + labelW + 6;
+    scroll.querySelectorAll(".tl-block").forEach(function (btn) {
+      const r = btn.getBoundingClientRect();
+      const shift = Math.max(0, Math.min(pinX - r.left, Math.max(0, r.width - 18)));
+      btn.style.paddingLeft = (6 + shift) + "px";
+    });
+    scroll.querySelectorAll(".tl-empty").forEach(function (el) {
+      const trackLeft = el.parentElement.getBoundingClientRect().left;
+      el.style.transform = "translateX(" + Math.max(0, pinX - trackLeft) + "px)";
+    });
+  }
+  scroll.addEventListener("scroll", pinLabels, {passive: true});
+  window.addEventListener("resize", pinLabels);
+  pinLabels();
+
+  function closePop() { pop.hidden = true; pop.innerHTML = ""; }
+  function openPop(btn) {
+    const day = TL_DAYS.find(function (d) { return d.id === btn.getAttribute("data-day"); });
+    const item = day && day.items[Number(btn.getAttribute("data-idx"))];
+    if (!item) return;
+    const city = (TL_CITIES[item.city] || TL_CITIES.travel).name;
+    pop.innerHTML = "<h3 id=\"tl-pop-title\">" + esc(item.title) + "</h3>" +
+      "<p><strong>Time:</strong> " + esc(item.timeFull || item.time) + (item.approx && String(item.timeFull || item.time).indexOf("approx") < 0 ? " · approximate" : "") + "</p>" +
+      "<p><strong>Place:</strong> " + esc(item.place) + " · " + esc(city) + "</p>" +
+      "<p><strong>Status:</strong> " + esc(item.ref) + "</p>" +
+      "<p>" + esc(item.detail) + "</p>" +
+      "<button type=\"button\" id=\"tl-pop-close\">Close</button>";
+    pop.hidden = false;
+    const r = btn.getBoundingClientRect();
+    const top = Math.min(window.innerHeight - pop.offsetHeight - 12, Math.max(12, r.bottom + 8));
+    const left = Math.min(window.innerWidth - pop.offsetWidth - 8, Math.max(8, r.left));
+    pop.style.top = top + "px";
+    pop.style.left = left + "px";
+    document.getElementById("tl-pop-close").focus();
+  }
+  scroll.addEventListener("click", function (e) {
+    const btn = e.target.closest(".tl-block");
+    if (btn) openPop(btn);
+  });
+  pop.addEventListener("click", function (e) {
+    if (e.target.id === "tl-pop-close") closePop();
+  });
+  document.addEventListener("click", function (e) {
+    if (!pop.hidden && !pop.contains(e.target) && !e.target.closest(".tl-block")) closePop();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closePop();
+  });
+})();
+</script>
 </body>
 </html>
