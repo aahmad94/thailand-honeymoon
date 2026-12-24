@@ -22,48 +22,59 @@ html{scroll-behavior:smooth;color-scheme:light}
 html[data-theme="dark"]{color-scheme:dark}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 :root{
---bg:#faf7f2;--ink:#1c1917;--muted:#57534e;--card:#fff;--line:#e7e0d6;--head:#134e4a;--head-ink:#fff;
---link:#134e4a;--accent:#134e4a;--accent-ink:#fff;--chip:#134e4a;--pop:#fff;--shadow:rgba(28,25,23,.16);
---tl-bg:#fff;--tl-head:#faf7f2;--tl-grid:#efeae3;--tl-row:#f0ebe3;--tl-split:#d6d3d1;--empty:#57534e;
---c-bangkok:#0f766e;--c-chiangmai:#b45309;--c-krabi:#1d4ed8;--c-phuket:#be185d;--c-travel:#44403c;
---flight-accent:#fff;--transfer-accent:#44403c
+--bg:#f6f6f4;--ink:#171717;--muted:#525252;--card:#ffffff;--line:#e5e5e5;--head:#f6f6f4;--head-ink:#171717;
+--link:#171717;--accent:#171717;--accent-ink:#ffffff;--chip:#262626;--pop:#ffffff;--shadow:rgba(0,0,0,.08);
+--tl-bg:#ffffff;--tl-head:#f6f6f4;--tl-grid:#ececec;--tl-row:#f0f0f0;--tl-split:#d4d4d4;--empty:#525252;
+--c-bangkok:#3f3f46;--c-chiangmai:#525252;--c-krabi:#404040;--c-phuket:#57534e;--c-travel:#262626;
+--flight-accent:#ffffff;--transfer-accent:#525252;
+--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif
 }
 html[data-theme="dark"]{
---bg:#0b1020;--ink:#e7eefc;--muted:#b7c3d9;--card:#141b2d;--line:#2a3654;--head:#08111f;--head-ink:#f4f7ff;
---link:#7dd3fc;--accent:#67e8f9;--accent-ink:#08202a;--chip:#155e75;--pop:#121a2c;--shadow:rgba(0,0,0,.45);
---tl-bg:#0e1526;--tl-head:#121a2c;--tl-grid:#243049;--tl-row:#1c2740;--tl-split:#3b4d73;--empty:#93a4c3;
---c-bangkok:#22d3ee;--c-chiangmai:#fbbf24;--c-krabi:#a3e635;--c-phuket:#f472b6;--c-travel:#c4b5fd;
---flight-accent:#f8fafc;--transfer-accent:#fde68a
+--bg:#0a0a0a;--ink:#f5f5f5;--muted:#a3a3a3;--card:#141414;--line:#222222;--head:#0a0a0a;--head-ink:#f5f5f5;
+--link:#f5f5f5;--accent:#e5e5e5;--accent-ink:#0a0a0a;--chip:#262626;--pop:#161616;--shadow:rgba(0,0,0,.5);
+--tl-bg:#111111;--tl-head:#161616;--tl-grid:#222222;--tl-row:#1a1a1a;--tl-split:#333333;--empty:#a3a3a3;
+--c-bangkok:#d4d4d4;--c-chiangmai:#a3a3a3;--c-krabi:#e5e5e5;--c-phuket:#bdbdbd;--c-travel:#f5f5f5;
+--flight-accent:#f5f5f5;--transfer-accent:#d4d4d4
 }
-body{margin:0;font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.55}
-a{color:var(--link)}
-header{background:var(--head);color:var(--head-ink);padding:2rem 1.25rem}
-.themebar{position:sticky;top:0;z-index:40;display:flex;justify-content:flex-end;padding:.45rem .8rem;background:var(--head)}
-.themebar button{border:1px solid var(--accent);background:var(--card);color:var(--ink);border-radius:999px;padding:.28rem .7rem;font:600 .78rem Georgia,serif;cursor:pointer}
-.wrap{max-width:740px;margin:0 auto;padding:1.25rem}
-h1{font-weight:600;font-size:1.7rem;margin:0 0 .35rem}
-h2{color:var(--accent);font-size:1.2rem;margin:.9rem 0 .45rem}
-.sec{display:flex;align-items:center;justify-content:space-between;gap:.6rem;scroll-margin-top:52px}
-.sec h2{margin:.9rem 0 .45rem;flex:1 1 auto;min-width:0}
-a.top{flex:0 0 auto;white-space:nowrap;font-size:.75rem;line-height:1.2;color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;padding:.22rem .55rem;background:var(--card)}
-a.top:hover,a.top:focus{background:var(--accent);color:var(--accent-ink)}
-#index,#booked,#booking-requested,#flights,#sleep,#move,#days,#timeline,#pictures,#potential,#shopping,#bangkok,#chiang-mai,#krabi,#phuket,#shop-bangkok,#shop-chiang-mai,#shop-krabi,#shop-phuket,#potential-bangkok,#potential-chiang-mai,#potential-phuket,[id^="day-"],[id^="pic"]{scroll-margin-top:52px}
-.toc{margin:.2rem 0 0;padding-left:1.15rem}
-.toc li{margin:.18rem 0}
-.toc ul{margin:.15rem 0 .35rem;padding-left:1.1rem}
-.toc a{color:var(--link)}
-tr[id]{scroll-margin-top:52px}
+html{overflow-anchor:none}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6;font-size:1rem}
+a{color:var(--link);text-underline-offset:2px}
+header{background:var(--head);color:var(--head-ink);padding:2.5rem 1.25rem 1.5rem}
+.themebar{position:sticky;top:0;z-index:40;display:flex;justify-content:flex-end;padding:10px 16px;background:var(--bg)}
+.themebar button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font:500 .8rem var(--sans);cursor:pointer}
+.wrap{max-width:760px;margin:0 auto;padding:24px 20px 40px}
+h1{font-weight:600;font-size:1.75rem;letter-spacing:-.02em;margin:0 0 8px;line-height:1.2}
+h2{color:var(--ink);font-size:1.125rem;font-weight:600;margin:0;letter-spacing:-.01em}
+.sec{display:flex;align-items:center;justify-content:space-between;gap:12px;scroll-margin-top:112px;padding:8px 0}
+.sec h2{margin:0;flex:1 1 auto;min-width:0}
+.fold-toggle{display:flex;align-items:center;gap:10px;width:100%;margin:0;padding:8px 0;border:0;background:transparent;color:var(--ink);font:600 1.125rem/1.3 var(--sans);letter-spacing:-.01em;text-align:left;cursor:pointer}
+.fold-toggle::before{content:"";width:7px;height:7px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(-45deg);flex:0 0 auto;transition:transform .2s ease}
+.fold-toggle[aria-expanded="true"]::before{transform:rotate(45deg)}
+.fold{margin:8px 0 0;border-top:1px solid var(--line)}
+.fold-panel{overflow:hidden}
+.fold-panel.is-settled{overflow:visible}
+.fold-panel[hidden]{display:none}
+.fold-collapse{display:inline-block;margin:20px 0 8px;border:0;background:transparent;color:var(--muted);font:500 .8rem var(--sans);padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.jump{position:sticky;top:52px;z-index:35;background:var(--bg);border-bottom:1px solid var(--line)}
+.jump-inner{max-width:760px;margin:0 auto;display:flex;gap:4px;overflow-x:auto;padding:8px 16px;-webkit-overflow-scrolling:touch}
+.jump a{flex:0 0 auto;color:var(--muted);text-decoration:none;font-size:.8rem;padding:6px 8px;border-radius:8px}
+.jump a:hover,.jump a:focus{color:var(--ink);background:var(--card)}
+a.top{flex:0 0 auto;white-space:nowrap;font-size:.75rem;line-height:1.2;color:var(--muted);text-decoration:none;padding:4px 0}
+a.top:hover,a.top:focus{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.fold-toggle::before{transition:none}}
+#booked,#booking-requested,#flights,#sleep,#move,#days,#timeline,#pictures,#potential,#shopping,#bangkok,#chiang-mai,#krabi,#phuket,#shop-bangkok,#shop-chiang-mai,#shop-krabi,#shop-phuket,#potential-bangkok,#potential-chiang-mai,#potential-phuket,[id^="day-"],[id^="pic"]{scroll-margin-top:112px}
+tr[id]{scroll-margin-top:112px}
 @media (max-width:520px){
 .sec{gap:.4rem}
 a.top{font-size:.7rem;padding:.2rem .48rem}
 }
-a.sheet{display:inline-block;margin-top:.8rem;background:var(--card);color:var(--accent);text-decoration:none;font-weight:600;padding:.45rem .8rem;border-radius:999px}
+a.sheet{display:inline-block;margin-top:16px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;padding:8px 14px;border-radius:999px}
 a.n{display:inline-block;background:var(--chip);color:#fff;text-decoration:none;font-size:.72rem;padding:.05rem .38rem;border-radius:999px;margin-left:.2rem;vertical-align:super}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem;margin:.75rem 0}
+.card{background:var(--card);border:0;border-radius:12px;padding:20px;margin:16px 0}
 .ok{color:var(--accent);font-weight:600}
 table{width:100%;border-collapse:collapse;font-size:.9rem}
-td,th{text-align:left;padding:.4rem .3rem;border-bottom:1px solid var(--line);vertical-align:top}
-figure{margin:0 0 1.2rem;scroll-margin-top:52px}
+td,th{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+figure{margin:0 0 1.2rem;scroll-margin-top:112px}
 figure img{width:100%;height:220px;object-fit:cover;border-radius:12px;display:block}
 figcaption{font-size:.85rem;color:var(--muted);margin-top:.35rem}
 .tl-note{margin:.2rem 0 .6rem;color:var(--muted);font-size:.9rem}
@@ -82,7 +93,7 @@ figcaption{font-size:.85rem;color:var(--muted);margin-top:.35rem}
 .tl-hourlab{flex:0 0 var(--tl-hour);width:var(--tl-hour);font-size:.68rem;color:var(--muted);padding:.25rem 0 .25rem .15rem}
 .tl-row{border-bottom:1px solid var(--tl-row)}
 .tl-row.city-start{border-top:2px solid var(--tl-split)}
-.tl-block{position:absolute;height:3.15rem;border-radius:8px;padding:.18rem .32rem;overflow:hidden;font:600 .66rem/1.15 Georgia,serif;text-align:left;cursor:pointer;border:0;background:var(--block);color:#fff}
+.tl-block{position:absolute;height:3.15rem;border-radius:8px;padding:.18rem .32rem;overflow:hidden;font:600 .66rem/1.15 var(--sans);text-align:left;cursor:pointer;border:0;background:var(--block);color:#fff}
 .tl-block span,.tl-block small{display:block}
 .tl-block small{font-weight:400;opacity:.92;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tl-block.planned,.tl-block.pending{background:color-mix(in srgb,var(--block) 14%,var(--tl-bg));border:1.5px dashed var(--block);color:var(--block)}
@@ -92,12 +103,12 @@ figcaption{font-size:.85rem;color:var(--muted);margin-top:.35rem}
 .tl-block.tbd{position:relative;display:inline-block;margin:.35rem .35rem 0;left:auto;top:auto;width:auto;min-width:7.2rem;height:3.15rem}
 .tl-swatch.flight{background:var(--c-travel);box-shadow:inset 3px 0 0 #fff}
 .tl-swatch.transfer{background:repeating-linear-gradient(90deg,var(--card),var(--card) 3px,#a8a29e 3px,#a8a29e 6px);border:1.5px solid #78716c}
-html[data-theme="dark"] .tl-block.booked{background:color-mix(in srgb,var(--block) 22%,#0b1220);color:#f8fafc;border:1px solid var(--block);box-shadow:0 0 10px color-mix(in srgb,var(--block) 55%,transparent)}
-html[data-theme="dark"] .tl-block.planned,html[data-theme="dark"] .tl-block.pending{background:#0b1220;color:var(--block);border:1.5px solid var(--block);box-shadow:0 0 8px color-mix(in srgb,var(--block) 40%,transparent)}
-html[data-theme="dark"] .tl-block.flight{box-shadow:inset 3px 0 0 var(--flight-accent),0 0 10px color-mix(in srgb,var(--block) 50%,transparent)}
-html[data-theme="dark"] .tl-block.transfer{border-color:var(--transfer-accent);color:#fde68a;background:#1a1608;box-shadow:0 0 8px rgba(253,230,138,.35)}
-html[data-theme="dark"] .tl-block.layover{color:#f8fafc;background:#12182a}
-html[data-theme="dark"] .tl-swatch.planned{background:#0b1220;border-color:var(--c-bangkok)}
+html[data-theme="dark"] .tl-block.booked{background:#262626;color:#f5f5f5;border:1px solid #3f3f46;box-shadow:none}
+html[data-theme="dark"] .tl-block.planned,html[data-theme="dark"] .tl-block.pending{background:#111111;color:#e5e5e5;border:1.5px solid #525252;box-shadow:none}
+html[data-theme="dark"] .tl-block.flight{box-shadow:inset 3px 0 0 var(--flight-accent)}
+html[data-theme="dark"] .tl-block.transfer{border-color:var(--transfer-accent);color:#f5f5f5;background:#161616;box-shadow:none}
+html[data-theme="dark"] .tl-block.layover{color:#f5f5f5;background:#161616}
+html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3a3}
 .tl-empty{display:inline-block;margin:.95rem 0 0 .5rem;color:var(--empty);font-size:.75rem}
 .tl-pop{position:fixed;z-index:50;max-width:min(22rem,calc(100vw - 1.5rem));background:var(--pop);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem;box-shadow:0 8px 24px var(--shadow);font-size:.85rem}
 .tl-pop[hidden]{display:none}
@@ -111,15 +122,15 @@ html[data-theme="dark"] .tl-swatch.planned{background:#0b1220;border-color:var(-
 }
 
 .places-wide{width:min(1120px,calc(100vw - 1.5rem));margin-left:calc(50% - min(560px,50vw - .75rem))}
-.place-city{margin:1.1rem 0 .4rem;color:var(--accent);font-size:1.05rem}
+.place-city{margin:24px 0 12px;color:var(--ink);font-size:1rem;font-weight:600}
 .place-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media (min-width:760px){.place-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (min-width:1040px){.place-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.place-card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.place-card{background:var(--card);border:0;border-radius:12px;overflow:hidden}
 .place-card[open]{grid-column:1/-1}
 .place-card summary{list-style:none;cursor:pointer}
 .place-card summary::-webkit-details-marker{display:none}
-.place-card img{width:100%;height:108px;object-fit:cover;display:block;background:#d6d0c6}
+.place-card img{width:100%;height:108px;object-fit:cover;display:block;background:#e5e5e5}
 .place-card[open] img{height:180px}
 .place-card h3{font-size:.9rem;line-height:1.25;margin:8px 12px 4px}
 .place-citylab,.place-blurb{display:block;margin:0 12px 8px;color:var(--muted);font-size:.74rem;line-height:1.3}
@@ -138,35 +149,26 @@ html[data-theme="dark"] .tl-swatch.planned{background:#0b1220;border-color:var(-
 <body id="top">
 <div class="themebar"><button type="button" id="theme-toggle" aria-pressed="false">Dark mode</button></div>
 <header><div class="wrap" style="padding-top:0;padding-bottom:0"><h1>10–23 January 2027</h1><p>Adeel and Khadija. Lahore night flight, Bangkok, Chiang Mai, Avani Krabi, Ayara Kamala, home Saturday.</p><a class="sheet" href="https://docs.google.com/spreadsheets/d/17u6WbkWd4Rahf2wSTU9_dW2BuaPe8zLbGDSgJpSN1qM/edit">Open the itinerary spreadsheet</a></div></header>
-<div class="wrap">
-<div class="sec" id="index"><h2>Index</h2><a class="top" href="#top">Back to top</a></div>
-<nav class="card" aria-label="Itinerary index">
-<ol class="toc">
-<li><a href="#booked">Booked</a></li>
-<li><a href="#booking-requested">Booking requested</a></li>
-<li><a href="#flights">Flights to hold</a></li>
-<li><a href="#sleep">Where we sleep</a></li>
-<li><a href="#move">How we move</a></li>
-<li><a href="#timeline">Timeline</a></li>
-<li><a href="#days">Day-by-day</a></li>
-<li><a href="#pictures">Pictures</a></li>
-<li><a href="#shopping">Places of interest</a>
-<ul>
-<li><a href="#shop-bangkok">Bangkok</a></li>
-<li><a href="#shop-chiang-mai">Chiang Mai</a></li>
-<li><a href="#shop-krabi">Krabi</a></li>
-<li><a href="#shop-phuket">Phuket</a></li>
-</ul></li>
-<li><a href="#potential">Potential places of interest</a>
-<ul>
-<li><a href="#potential-bangkok">Bangkok</a></li>
-<li><a href="#potential-chiang-mai">Chiang Mai</a></li>
-<li><a href="#potential-phuket">Phuket</a></li>
-</ul></li>
-</ol>
+<nav class="jump" aria-label="Jump to section">
+<div class="jump-inner">
+<a href="#booked">Booked</a>
+<a href="#booking-requested">Requested</a>
+<a href="#flights">Flights</a>
+<a href="#sleep">Sleep</a>
+<a href="#move">Move</a>
+<a href="#timeline">Timeline</a>
+<a href="#days">Days</a>
+<a href="#pictures">Pictures</a>
+<a href="#shopping">Places</a>
+<a href="#potential">Ideas</a>
+</div>
 </nav>
+<div class="wrap">
 <div class="card"><strong>Current sheet:</strong> <a href="https://docs.google.com/spreadsheets/d/17u6WbkWd4Rahf2wSTU9_dW2BuaPe8zLbGDSgJpSN1qM/edit">thailand-honeymoon-jan-2027</a>. Pink rows are hotel changes and the flight home. Booked stays and activities are below.</div>
-<div class="sec" id="booked"><h2>Booked</h2><a class="top" href="#index">Back to top</a></div>
+<section class="fold" data-section="booked" id="booked">
+<div class="sec"><h2><button type="button" class="fold-toggle" aria-expanded="false" aria-controls="booked-panel">Booked</button></h2><a class="top" href="#top">Back to top</a></div>
+<div class="fold-panel" id="booked-panel" hidden>
+
 <div class="card">
 <p><span class="ok">Confirmed.</span> <a href="https://www.marriott.com/en-us/hotels/bkksi-royal-orchid-sheraton-riverside-hotel-bangkok/overview/">Royal Orchid Sheraton Riverside</a>, 10–12 Jan, 2 nights. Confirmation <strong>90355825</strong>. Deluxe king, river view. <a class="n" href="#pic1">1</a></p>
 <p>Total 11,227.82 THB. Booked with a friend's family-member discount. The app shows 1 room, 1 guest. Add Khadija before arrival, and request early check-in for the 6–7 AM landing.</p>
@@ -189,26 +191,50 @@ html[data-theme="dark"] .tl-swatch.planned{background:#0b1220;border-color:var(-
 <div class="card">
 <p><span class="ok">Confirmed. Paid.</span> Bundhaya Speed Boat (BOOKED), Krabi to Phuket: Wed 20 Jan 2027. Ao Nang (Nopparat Thara Beach pier), Krabi → Rassada Pier, Phuket. Departs 11:30, arrives 12:30. Check-in at 10:45 (45 min before); check-in closes 11:15. Economy, 2 adults. Booking <strong>PF168589</strong> via PhuketFerry.com (LiVa.com). Paid THB 2,070 (~$60.50 / PKR 16,700). E-ticket: PhuketFerry account &gt; Bookings (show printed or on phone). Luggage 30 kg. Grab from Rassada Pier to Ayara Kamala (Phuket), 25 km, 35–50 min. <a class="n" href="#pic6">6</a></p>
 </div>
-<div class="sec" id="booking-requested"><h2>Booking requested</h2><a class="top" href="#index">Back to top</a></div>
+<button type="button" class="fold-collapse">Collapse</button>
+</div>
+</section>
+<section class="fold" data-section="booking-requested" id="booking-requested">
+<div class="sec"><h2><button type="button" class="fold-toggle" aria-expanded="false" aria-controls="booking-requested-panel">Booking requested</button></h2><a class="top" href="#top">Back to top</a></div>
+<div class="fold-panel" id="booking-requested-panel" hidden>
+
 <div class="card">
 <p><strong>Mon 11 Jan, Bangkok: LABX Clinic, Siam Square One branch, 6th floor.</strong> LABX 1:30 PM (moved from 1:00 per Adeel), nanofacial for Khadija, est. ~1–1.5h. Status: clinic admin was making the appointment; deposit (if any) not yet confirmed. Near BTS Siam. Clinic hours 11:30 AM–7:00 PM. <a href="https://labxclinic.com/en/contact-us/">LABX</a> · <a href="https://www.google.com/maps/search/?api=1&query=LABX+Clinic+Siam+Square+One+6th+floor+Bangkok">Map</a></p>
 <p>Mon 18 Jan Phi Phi is booked with Thalassa Tour; see Booked.</p>
 </div>
-<div class="sec" id="flights"><h2>Flights to hold</h2><a class="top" href="#index">Back to top</a></div>
+<button type="button" class="fold-collapse">Collapse</button>
+</div>
+</section>
+<section class="fold" data-section="flights" id="flights">
+<div class="sec"><h2><button type="button" class="fold-toggle" aria-expanded="false" aria-controls="flights-panel">Flights to hold</button></h2><a class="top" href="#top">Back to top</a></div>
+<div class="fold-panel" id="flights-panel" hidden>
+
 <div class="card">
 <p><a href="https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTA5Ih8KA0xIRRIKMjAyNy0wMS0wORoDQktLKgJURzIDMzQ2agcIARIDTEhFcgcIARIDQktLQAFIAXABggELCP___________wGYAQI&tfu=CmxDalJJTWpkbU0xUnBWV2x0UzI5QlJteHRXRkZDUnkwdExTMHRMUzE1Ykdab01pMXVNVUZCUVVGQlIzSkJXRFpqVHpKa05WTkJFZ1ZVUnpNME5ob0xDUHI3QWhBQ0dnTlZVMFE0SEhENit3ST0SAggAIgA">LHE → BKK, night of 9 Jan</a> — Thai TG346. Lahore (LHE) 22:45 → Bangkok (BKK) 10 Jan 05:10. PNR <strong>D8YP66</strong>. Transfer: home in Lahore → LHE, arriving by 20:45 (about 45 min, so 20:00–20:45, approx.). Out of the Bangkok airport around 06:30–07:00. Book her name exactly as the current passport.</p>
 <p><a href="https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTEyIh8KA0JLSxIKMjAyNy0wMS0xMhoDQ05YKgJURzIDMTA2agcIARIDQktLcgcIARIDQ05YQAFIAXABggELCP___________wGYAQI&tfu=CmhDalJJV0VwVlRVRlhjMVZuV0ZWQlFVeHROVkZDUnkwdExTMHRMUzB0TFMxMmQzbHFPVUZCUVVGQlIzSkJVMGgzVDI5RVpVbEJFZ1ZVUnpFd05ob0tDTmxLRUFJYUExVlRSRGdjY05sSxICCAAiAA">BKK → CNX, 12 Jan</a> — Thai TG106. BKK 12:00 → Chiang Mai (CNX) 13:20. PNR <strong>5MSHTH</strong>. Checkout Sheraton that morning. Transfer: Royal Orchid Sheraton → BKK (Suvarnabhumi), about 45–60 min, leave about 9:00 and arrive by 10:00.</p>
 <p><a href="https://www.google.com/travel/flights/booking?tfs=CBwQAhpGEgoyMDI3LTAxLTE1IiAKA0NOWBIKMjAyNy0wMS0xNRoDS0JWKgJGRDIEMzA3NmoHCAESA0NOWHINCAMSCS9tLzAxZzltZkABSAFwAYIBCwj___________8BmAEC&tfu=CmxDalJJVm5Sb2RGODFjekI1Y2pCQlJrMXdjR2RDUnkwdExTMHRMUzEyZEd0MU5TMXVNVUZCUVVGQlIzSkJVMUpGUkcxQ1lqUkJFZ1pHUkRNd056WWFDZ2lFZGhBQ0dnTlZVMFE0SEhDRWRnPT0SAggAIgMKATA">CNX → KBV, 15 Jan</a> — AirAsia FD3076. Booking <strong>IID9RK</strong>. Depart Chiang Mai (CNX) Terminal 2 at 12:55, arrive Krabi (KBV) at 14:55. 2h, non-stop, both GMT+7. Transfer: Phra Singh Village → CNX, about 20 min, leave about 10:35 and arrive about 10:55, 2 hours before departure. Confirmed Avani airport pickup, THB 1,000, paid at the hotel. Starts about 14:55–15:30. Arrive Avani+ Ao Nang Cliff about 16:15 (est.).</p>
 <p><a href="https://www.google.com/travel/flights/booking?tfs=CBwQAhpmEgoyMDI3LTAxLTIzIh8KA0hLVBIKMjAyNy0wMS0yMxoDQktLKgJURzIDMjA4Ih8KA0JLSxIKMjAyNy0wMS0yMxoDTEhFKgJURzIDMzQ1ag0IAxIJL20vMGZfcjFfcgcIARIDTEhFQAFIAXABggELCP___________wGYAQI&tfu=CnRDalJJWDJkWU1scGxNSGRIWkdOQlIweHJVbmRDUnkwdExTMHRMUzB0TFhaMGVuSXhOMEZCUVVGQlIzSkJXREJSU1RNdFpITkJFZ3RVUnpJd09IeFVSek0wTlJvTENQeTRBeEFDR2dOVlUwUTRISEQ4dUFNPRICCAAiAwoBMA">HKT → BKK → LHE, 23 Jan</a> — TG208 HKT 13:40 → BKK 15:10, layover 15:10–18:25, TG345 BKK 18:25 → Lahore (LHE) 21:40. Return PNR <strong>D94RVI</strong>, ticket 217-2350730454. Transfer: Ayara Kamala → HKT, about 40–50 min, leave about 10:50 and arrive by 11:40.</p>
 </div>
-<div class="sec" id="sleep"><h2>Where we sleep</h2><a class="top" href="#index">Back to top</a></div>
+<button type="button" class="fold-collapse">Collapse</button>
+</div>
+</section>
+<section class="fold" data-section="sleep" id="sleep">
+<div class="sec"><h2><button type="button" class="fold-toggle" aria-expanded="false" aria-controls="sleep-panel">Where we sleep</button></h2><a class="top" href="#top">Back to top</a></div>
+<div class="fold-panel" id="sleep-panel" hidden>
+
 <div class="card">
 <p><strong>10–12 Jan — <a href="https://www.marriott.com/en-us/hotels/bkksi-royal-orchid-sheraton-riverside-hotel-bangkok/overview/">Royal Orchid Sheraton</a>, confirmation 90355825.</strong> Deluxe king, river view. 11,227.82 THB for two nights. <a class="n" href="#pic1">1</a></p>
 <p><strong>12–15 Jan — <a href="https://www.booking.com/hotel/th/phra-singh-village-chiang-mai.html">Phra Singh Village</a>, Deluxe with Balcony.</strong> About $500. Walk to Wat Phra Singh <a class="n" href="#pic2">2</a>.</p>
 <p><strong>15–20 Jan — <a href="https://www.booking.com/hotel/th/aonang-cliff-beach-resort.html">Avani Ao Nang Cliff Krabi Resort</a>, five nights</strong> <a class="n" href="#pic4">4</a>. Pier for Railay and the Phuket boat is next door.</p>
 <p><strong>20–23 Jan — <a href="https://www.booking.com/hotel/th/ayara-kamala-resort-spa.html">Ayara Kamala</a>, Grand Thai with ocean view and spa bath.</strong> Refundable. Breakfast included. Skip prepaid lunch and dinner. <a class="n" href="#pic6">6</a></p>
 </div>
-<div class="sec" id="move"><h2>How we move</h2><a class="top" href="#index">Back to top</a></div>
+<button type="button" class="fold-collapse">Collapse</button>
+</div>
+</section>
+<section class="fold" data-section="move" id="move">
+<div class="sec"><h2><button type="button" class="fold-toggle" aria-expanded="false" aria-controls="move-panel">How we move</button></h2><a class="top" href="#top">Back to top</a></div>
+<div class="fold-panel" id="move-panel" hidden>
+
 <div class="card">
 <p>No car rental. Grab in Bangkok, Chiang Mai, and Phuket. Avani hotel car from KBV.</p>
 <p><strong>10 Jan, JODD Fairs night market, Bangkok:</strong> PLANNED, walk-in around 18:00. NEW LOCATION: JODD Fairs Ratchada, Ratchadaphisek Road beside Big C Place Ratchadaphisek (Din Daeng / Huai Khwang), 3-minute walk from MRT Thailand Cultural Centre Exit 4. Open daily 17:00–01:00, about 800 stalls. About 30–40 min from the Sheraton by Grab. The old site behind Central Rama 9 closed in January 2025 and some maps still show it, so check the pin says Ratchadaphisek / Thailand Cultural Centre. Halal flag: the famous Leng Saap 'volcano ribs' are pork and beer is everywhere; look for halal-signed stalls.</p>
@@ -220,14 +246,26 @@ html[data-theme="dark"] .tl-swatch.planned{background:#0b1220;border-color:var(-
 <p>Railay longtails need no booking <a class="n" href="#pic4">4</a>. Hong Islands: booked, GetYourGuide <strong>GYGX7M2H7QXX</strong>. GetYourGuide PIN: tpmbQUH#. High-speed catamaran. Pickup location: Avani Ao Nang Cliff Krabi Resort lobby, 328 Ao Nang, Muang, Krabi. Pickup window for the Ao Nang area: 08:00–08:30 AM (tour starts 9:00 AM). Be ready in the hotel lobby by 08:00. Reminder: eat breakfast at the hotel before the 08:00–08:30 lobby pickup. Exact pickup time to be confirmed: the provider will contact them 1–2 days before (Jan 15–16). Drop-off is back at the same hotel. What to bring: swimwear and a towel. Lunch: the operator confirmed on WhatsApp that the lunch is halal ("Don't worry, we are Muslim") <a class="n" href="#pic5">5</a>.</p>
 <p><strong>18 Jan, Phi Phi:</strong> Booked, GetYourGuide <strong>GYGBLG7LF524</strong>. GetYourGuide PIN: W62G1BL5. Thalassa Tour, speedboat. Leave the Avani+ Ao Nang Cliff by about 7:20 and eat breakfast at the hotel first. Pickup 7:45 AM at King Kitchen (876 Ao Nang). Meet outside Krabi Resort, in front of King Kitchen, beside the King sign. Tour starts 8:00 AM and runs until about 3:30 PM. Drop-off free to any Ao Nang hotel. Keep an eye on your phone for last-minute changes.</p>
 </div>
-<div class="sec" id="timeline"><h2>Timeline</h2><a class="top" href="#index">Back to top</a></div>
+<button type="button" class="fold-collapse">Collapse</button>
+</div>
+</section>
+<section class="fold" data-section="timeline" id="timeline">
+<div class="sec"><h2><button type="button" class="fold-toggle" aria-expanded="true" aria-controls="timeline-panel">Timeline</button></h2><a class="top" href="#top">Back to top</a></div>
+<div class="fold-panel" id="timeline-panel">
+
 <div class="card">
 <p class="tl-note">Timed items from the day-by-day plan. Scroll sideways for the hours. Tap a block for the full detail. Solid blocks are booked; outlined blocks are planned or still pending. Flights have a plane mark; transfers have a car mark.</p>
 <div class="tl-legend" id="tl-legend"></div>
 <div class="tl-scroll" id="tl-scroll" tabindex="0" aria-label="Trip timeline, scroll sideways for later hours"></div>
 </div>
 <div class="tl-pop" id="tl-pop" hidden role="dialog" aria-modal="true" aria-labelledby="tl-pop-title"></div>
-<div class="sec" id="days"><h2>Day-by-day</h2><a class="top" href="#index">Back to top</a></div>
+<button type="button" class="fold-collapse">Collapse</button>
+</div>
+</section>
+<section class="fold" data-section="days" id="days">
+<div class="sec"><h2><button type="button" class="fold-toggle" aria-expanded="true" aria-controls="days-panel">Day-by-day</button></h2><a class="top" href="#top">Back to top</a></div>
+<div class="fold-panel" id="days-panel">
+
 <div class="card"><table>
 <tr><th>Date</th><th>Where</th><th>Do</th></tr>
 <tr id="day-sat-9"><td>Sat 9</td><td>On the plane</td><td>Transfer home in Lahore → LHE, 20:00–20:45, arrive by 20:45 (approx.). Thai TG346 Lahore (LHE) 22:45 → Bangkok (BKK) 10 Jan 05:10. PNR D8YP66. Not a hotel night.</td></tr>
@@ -246,14 +284,26 @@ html[data-theme="dark"] .tl-swatch.planned{background:#0b1220;border-color:var(-
 <tr id="day-fri-22"><td>Fri 22</td><td>Ayara</td><td>Massage. Pack. Book the airport Grab. ~16:00–19:00 <a href="https://www.google.com/maps/search/?api=1&query=Cafe+Phuket+Viewpoint+255+Phrabaramee+Rd+Patong">Cafe Phuket Viewpoint</a>, Phuket — sunset cafe, visit est. ~1h. PLANNED, walk-in. No reservation needed. 255 Phrabaramee Rd, Patong, Kathu, Phuket 83150 (coast road between Kamala and Patong, about 15 min by Grab from Ayara Kamala). Open daily 10:30–19:30; sunset around 18:20. Arrive before 16:00 for the lower sunset terrace. Cash only. Minimum 1 food + 1 drink per person (or a 200–300 THB seat fee). Drinks about 150–400 THB, food 250–500 THB. Swing photo about 100 THB. Halal flag: not halal and serves cocktails; stick to coffee, mocktails, smoothies and the vegetarian/vegan or seafood dishes.</td></tr>
 <tr id="day-sat-23"><td>Sat 23</td><td>Home</td><td>Transfer Ayara Kamala → HKT, about 40–50 min, leave about 10:50 and arrive by 11:40. TG208 HKT 13:40 → BKK 15:10. Layover 15:10–18:25. TG345 BKK 18:25 → Lahore (LHE) 21:40. Return PNR D94RVI, ticket 217-2350730454.</td></tr>
 </table></div>
-<div class="sec" id="pictures"><h2>Pictures</h2><a class="top" href="#index">Back to top</a></div>
+<button type="button" class="fold-collapse">Collapse</button>
+</div>
+</section>
+<section class="fold" data-section="pictures" id="pictures">
+<div class="sec"><h2><button type="button" class="fold-toggle" aria-expanded="false" aria-controls="pictures-panel">Pictures</button></h2><a class="top" href="#top">Back to top</a></div>
+<div class="fold-panel" id="pictures-panel" hidden>
+
 <figure id="pic1"><img src="images/pic-chao-phraya.webp" alt="Chao Phraya river in daylight" /><figcaption>1 — Chao Phraya, Sheraton river-view king. Conf 90355825.</figcaption></figure>
 <figure id="pic2"><img src="images/pic-wat-chedi-luang.webp" alt="Wat Chedi Luang" /><figcaption>2 — Wat Chedi Luang, a walk from Phra Singh Village.</figcaption></figure>
 <figure id="pic3"><img src="images/pic-hot-air-balloon.webp" alt="Hot air balloon" /><figcaption>3 — Dawn balloon, 13 Jan. Ref 20261005-6ac3d8d8c53f6.</figcaption></figure>
 <figure id="pic4"><img src="images/pic-railay.webp" alt="Railay" /><figcaption>4 — Railay, longtail from the Avani pier.</figcaption></figure>
 <figure id="pic5"><img src="images/pic-hong-islands.webp" alt="Andaman islands" /><figcaption>5 — Hong Islands, 17 Jan. Booked GetYourGuide GYGX7M2H7QXX. GetYourGuide PIN: tpmbQUH#. High-speed catamaran, GR Rungtawan Co., Ltd.</figcaption></figure>
 <figure id="pic6"><img src="images/pic-kamala-coast.webp" alt="Phuket coast" /><figcaption>6 — Kamala coast, below Ayara.</figcaption></figure>
-<div class="sec"><h2 id="shopping">Places of interest</h2><a class="top" href="#index">Back to top</a></div>
+<button type="button" class="fold-collapse">Collapse</button>
+</div>
+</section>
+<section class="fold" data-section="shopping" id="shopping">
+<div class="sec"><h2><button type="button" class="fold-toggle" id="shopping-title" aria-expanded="false" aria-controls="shopping-panel">Places of interest</button></h2><a class="top" href="#top">Back to top</a></div>
+<div class="fold-panel" id="shopping-panel" hidden>
+
 <div class="places-wide">
 <p class="place-note">Cards are grouped by trip order. Tap a card or Expand for the full notes. Collapse closes an open card. Drive times are OSRM driving routes from that city's stay, rounded to about 5 minutes. Islands that need a boat say so.</p>
 <h3 class="place-city" id="shop-bangkok">Bangkok</h3>
@@ -697,9 +747,19 @@ html[data-theme="dark"] .tl-swatch.planned{background:#0b1220;border-color:var(-
 <div class="card place-note"><p><strong>Online backup:</strong> Konvy / Shopee / Lazada / TikTok Shop (Flower Knows Thailand official).</p>
 <p>Flower Knows partner status and branch counts are from our notes and are unverified.</p>
 </div>
+<button type="button" class="fold-collapse">Collapse</button>
 </div>
-<div class="sec" id="potential"><h2>Potential places of interest</h2><a class="top" href="#index">Back to top</a></div>
+</section>
+
+</div>
+<div class="wrap"><section class="fold" data-section="potential" id="potential">
+<div class="sec"><h2><button type="button" class="fold-toggle" aria-expanded="false" aria-controls="potential-panel">Potential places of interest</button></h2><a class="top" href="#top">Back to top</a></div>
+<div class="fold-panel" id="potential-panel" hidden>
+
 <div class="card"><p>Not scheduled yet, just ideas. Chocolate Ville, Land of Angels, Early Owls, Claai Cafe, Carp Café, and Hey! Mango are in the city cards above, marked in their details.</p></div>
+<button type="button" class="fold-collapse">Collapse</button>
+</div>
+</section></div>
 <script>
 /* Timeline data sits next to the day-by-day schedule. Times are only those stated on this page. */
 const TL_START = 5 * 60;
@@ -928,6 +988,139 @@ const TL_DAYS = [
     if (!card) return;
     card.open = false;
     sync(card);
+  });
+})();
+
+
+(function () {
+  var KEY = "honeymoon-sections";
+  var defaults = {timeline: true, days: true};
+  var reduce = false;
+  try { reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) {}
+  function saved() {
+    try { return JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) { return null; }
+  }
+  function store(map) {
+    try { localStorage.setItem(KEY, JSON.stringify(map)); } catch (e) {}
+  }
+  function stateMap() {
+    var map = {};
+    document.querySelectorAll(".fold").forEach(function (fold) {
+      map[fold.getAttribute("data-section")] = fold.querySelector(".fold-toggle").getAttribute("aria-expanded") === "true";
+    });
+    return map;
+  }
+  function setOpen(fold, open, animate) {
+    var panel = fold.querySelector(".fold-panel");
+    var btn = fold.querySelector(".fold-toggle");
+    var isOpen = btn.getAttribute("aria-expanded") === "true";
+    if (isOpen === open && !(open && panel.hidden)) {
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      panel.classList.toggle("is-settled", open);
+      return;
+    }
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    panel.classList.remove("is-settled");
+    if (!animate || reduce) {
+      panel.hidden = !open;
+      panel.style.height = "";
+      panel.style.transition = "";
+      panel.classList.toggle("is-settled", open);
+      return;
+    }
+    panel.style.transition = "height .28s ease";
+    if (open) {
+      panel.hidden = false;
+      panel.style.height = "0px";
+      panel.offsetHeight;
+      panel.style.height = panel.scrollHeight + "px";
+      var opened = function (e) {
+        if (e.target !== panel) return;
+        panel.style.height = "auto";
+        panel.classList.add("is-settled");
+        panel.removeEventListener("transitionend", opened);
+      };
+      panel.addEventListener("transitionend", opened);
+    } else {
+      panel.style.height = panel.scrollHeight + "px";
+      panel.offsetHeight;
+      panel.style.height = "0px";
+      var closed = function (e) {
+        if (e.target !== panel) return;
+        panel.hidden = true;
+        panel.style.height = "";
+        panel.removeEventListener("transitionend", closed);
+      };
+      panel.addEventListener("transitionend", closed);
+    }
+  }
+  function scrollToEl(el) {
+    var top = el.getBoundingClientRect().top + window.scrollY - 112;
+    window.scrollTo({top: Math.max(0, top), behavior: reduce ? "auto" : "smooth"});
+  }
+  function openForHash(hash, scroll) {
+    if (!hash || hash === "#") return;
+    var id = hash.slice(1);
+    var target = document.getElementById(id);
+    if (!target) return;
+    var fold = target.closest(".fold");
+    if (fold) setOpen(fold, true, false);
+    if (scroll !== false) requestAnimationFrame(function () { scrollToEl(target); });
+  }
+  var initial = saved();
+  document.querySelectorAll(".fold").forEach(function (fold) {
+    var id = fold.getAttribute("data-section");
+    var open = initial && Object.prototype.hasOwnProperty.call(initial, id) ? !!initial[id] : !!defaults[id];
+    setOpen(fold, open, false);
+    fold.querySelector(".fold-toggle").addEventListener("click", function () {
+      var next = fold.querySelector(".fold-toggle").getAttribute("aria-expanded") !== "true";
+      setOpen(fold, next, true);
+      store(stateMap());
+    });
+    fold.querySelector(".fold-collapse").addEventListener("click", function () {
+      var panel = fold.querySelector(".fold-panel");
+      setOpen(fold, false, true);
+      store(stateMap());
+      var header = fold.querySelector(".fold-toggle");
+      var back = function () {
+        requestAnimationFrame(function () {
+          header.focus({preventScroll: true});
+          scrollToEl(fold);
+        });
+      };
+      if (reduce) back();
+      else panel.addEventListener("transitionend", function (e) {
+        if (e.target === panel && e.propertyName === "height") back();
+      }, {once: true});
+    });
+  });
+  document.querySelectorAll(".jump a").forEach(function (link) {
+    link.addEventListener("click", function (e) {
+      var id = link.getAttribute("href").slice(1);
+      var fold = document.getElementById(id);
+      if (!fold || !fold.classList.contains("fold")) return;
+      e.preventDefault();
+      var already = fold.querySelector(".fold-toggle").getAttribute("aria-expanded") === "true";
+      var panel = fold.querySelector(".fold-panel");
+      setOpen(fold, true, true);
+      store(stateMap());
+      history.replaceState(null, "", "#" + id);
+      scrollToEl(fold);
+      if (!already && !reduce) panel.addEventListener("transitionend", function (ev) {
+        if (ev.target === panel && ev.propertyName === "height") scrollToEl(fold);
+      }, {once: true});
+    });
+  });
+  openForHash(location.hash);
+  window.addEventListener("hashchange", function () { openForHash(location.hash); });
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest("a[href^='#']");
+    if (!a || a.closest(".jump")) return;
+    var hash = a.getAttribute("href");
+    if (!hash || hash === "#top") return;
+    e.preventDefault();
+    history.pushState(null, "", hash);
+    openForHash(hash);
   });
 })();
 
