@@ -143,8 +143,11 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 .place-pill{display:inline-block;margin:0;background:var(--chip);color:#fff;border-radius:999px;padding:2px 8px;font-size:.72rem;font-weight:600;line-height:1.3;white-space:nowrap}
 .place-detail{padding:12px 16px 16px;font-size:.88rem}
 .place-card[open] .place-detail{margin-top:12px}
+.place-card[open] .place-expand{display:none}
+.place-card[open] .place-actions{justify-content:flex-end}
 .place-detail p{margin:8px 0}
 .drive{display:inline-block;margin:0 0 8px;background:var(--chip);color:#fff;border-radius:999px;padding:2px 8px;font-size:.75rem;font-weight:600}
+.place-mapline{margin:8px 0}
 .place-collapse{margin-top:16px}
 .place-note{margin:12px 0}
 </style>
@@ -238,7 +241,7 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 
 <div class="card">
 <p>No car rental. Grab in Bangkok, Chiang Mai, and Phuket. Avani hotel car from KBV.</p>
-<p><strong>10 Jan, JODD Fairs night market, Bangkok:</strong> PLANNED, walk-in around 18:00. NEW LOCATION: JODD Fairs Ratchada, Ratchadaphisek Road beside Big C Place Ratchadaphisek (Din Daeng / Huai Khwang), 3-minute walk from MRT Thailand Cultural Centre Exit 4. Open daily 17:00–01:00, about 800 stalls. About 30–40 min from the Sheraton by Grab. The old site behind Central Rama 9 closed in January 2025 and some maps still show it, so check the pin says Ratchadaphisek / Thailand Cultural Centre. Halal flag: the famous Leng Saap 'volcano ribs' are pork and beer is everywhere; look for halal-signed stalls.</p>
+<p><strong>10 Jan, JODD Fairs night market, Bangkok:</strong> PLANNED, walk-in around 18:00. NEW LOCATION: JODD Fairs Ratchada, Ratchadaphisek Road beside Big C Place Ratchadaphisek (Din Daeng / Huai Khwang), 3-minute walk from MRT Thailand Cultural Centre Exit 4. Open daily 17:00–01:00, about 800 stalls. Google Maps driving check, Fri 25 Dec 2026 at 3:00 PM: about 28 min and 11.7 km from the Sheraton. The old site behind Central Rama 9 closed in January 2025 and some maps still show it, so check the pin says Ratchadaphisek / Thailand Cultural Centre. Halal flag: the famous Leng Saap 'volcano ribs' are pork and beer is everywhere; look for halal-signed stalls.</p>
 <p><strong>11 Jan, Bangkok:</strong> Breakfast at the hotel: Feast restaurant, Royal Orchid Sheraton (Bangkok), served 6:30–10:30 AM. Suggest eating ~9:00 and leaving by ~10:15. Arrival by 11:00 AM — FootCare Clinic by Dr. Cherdpong (Bangkok, Phra Nakhon). Address: 15-17 Prachathipatai Rd, Ban Phan Thom, Phra Nakhon, Bangkok 10200. Arranged via WhatsApp. Patient request APT-000206 (web ref VR-GVKDZ6G5). Same-day custom insoles with 4-hour express. Bring closed-heel shoes you wear regularly. No deposit. Estimated cost THB 7,500–8,500 ($219–248 / PKR 60,700–68,800). Open daily 9:00–17:00. WhatsApp +66 88 828 2080. Uber/Grab to Siam Square, ~25–40 min, arrive by about 13:15. LABX 1:30 PM (moved from 1:00 per Adeel) — LABX Clinic, Siam Square One branch, 6th floor (Bangkok, near BTS Siam): nanofacial for Khadija, est. ~1–1.5h. Status: clinic admin was making the appointment; deposit (if any) not yet confirmed. Clinic hours 11:30 AM–7:00 PM. Around 3:00 PM — insole pickup at FootCare Clinic, before Wat Arun. Clinic closes at 5 PM. LABX est. ~1.5h ends around 15:00 at Siam, so this pickup and the 15:30 Wat Arun start are tight. 15:30–17:30 — Wat Arun (Bangkok), PLANNED, not booked. Getting there: Chao Phraya express boat to Tha Tien, then the cross-river ferry. 17:30–~18:30 (est.) — Sunset river boat back: cross-river ferry, then Chao Phraya boat back to either the Royal Orchid Sheraton (Si Phraya/River City pier) or ICONSIAM (decide on the day). Bangkok sunset ~6:10 PM in mid-January, catch it from the boat. The Riverside Faraya halal dinner cruise on Jan 11: not planned for now.</p>
 <p><strong>20 Jan, Avani to Ayara:</strong> Bundhaya Speed Boat (BOOKED), Krabi to Phuket. Ao Nang (Nopparat Thara Beach pier), Krabi → Rassada Pier, Phuket. Departs 11:30, arrives 12:30. Check-in at 10:45 (45 min before); check-in closes 11:15. Economy, 2 adults. Booking PF168589 via PhuketFerry.com (LiVa.com). Paid THB 2,070 ($60.49 / PKR 16,745) on Visa ending 6092. Free cancellation until 11:30 on Jan 19, Bangkok time; card refunds have a 5% fee. Mostly dry, covered cabin. E-ticket: PhuketFerry account &gt; Bookings (show printed or on phone). Luggage 30 kg. Grab from Rassada Pier to Ayara Kamala (Phuket), 25 km, 35–50 min.</p>
 <p><strong>21 Jan, elephants:</strong> <a href="https://reservation.phuketmountain-elephantcare.com/">Phuket Mountain Elephant Care</a>, Chalong. Not booked yet. Fun Program, 45–60 minutes south of Ayara. The Jan 21 elephant program is still being decided.</p>
@@ -306,57 +309,59 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <div class="fold-panel" id="shopping-panel" hidden>
 
 <div class="places-wide">
-<p class="place-note">Cards are grouped by trip order. Tap a card or Expand for the full notes. Collapse closes an open card. Drive times are OSRM driving routes from that city's stay, rounded to about 5 minutes. Islands that need a boat say so.</p>
+<p class="place-note">Cards are grouped by trip order. Tap a card or Expand for the full notes. Collapse closes an open card. Drive times are Google Maps driving routes from that city's stay, departing 3:00 PM on Fri 25 Dec 2026, rounded to about 5 minutes. Islands that need a boat say so.</p>
 <h3 class="place-city" id="shop-bangkok">Bangkok</h3>
 <p class="place-city-line">Malls, a night market, and Chocolate Ville.</p>
 <div class="place-grid">
 <details class="place-card" id="place-iconsiam">
 <summary aria-expanded="false">
-<img src="images/bangkok-iconsiam.webp" alt="ICONSIAM on the Chao Phraya, Bangkok. Photo: Slyronit, CC BY-SA 4.0, Wikimedia Commons." width="600" height="400" loading="lazy" />
+<img src="images/bangkok-iconsiam.webp" alt="ICONSIAM on the Chao Phraya, Bangkok. Photo: Slyronit, CC BY-SA 4.0, Wikimedia Commons." width="600" height="450" loading="lazy" />
 <span class="place-citylab">Bangkok</span>
 <h3>ICONSIAM</h3>
 <span class="place-blurb">Riverside mall</span>
 <span class="place-tag">Scheduled · Sun 10 Jan, afternoon, maybe</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~10 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~20 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~10 min drive from Sheraton</p>
+<p class="drive">~20 min drive from Sheraton</p>
+<p class="place-mapline"><a class="place-map" href="https://www.google.com/maps/search/?api=1&query=ICONSIAM+Bangkok" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 <p><strong>ICONSIAM — Bangkok</strong>. Floors checked against the ICONSIAM directory and brand sites in Dec 2026. Stock changes, so call ahead for specific items.</p>
 <p><strong>Beauty: Flower Knows</strong></p>
-<p><strong>Beautrium, M floor, unit M05.</strong> Official Flower Knows Thailand partner, 7 branches nationwide. Best in-mall bet. Daily 10:00–22:00. <a href="https://thebeautrium.com/store_locations">Beautrium stores</a> · <a href="https://www.google.com/maps/search/?api=1&query=BEAUTRIUM+ICONSIAM+Bangkok">Map</a></p>
-<p><strong>Watsons, 5F, shop 502.</strong> Lists 4 Flower Knows items online; in-store stock can be spotty. Call 065-512-2060 to check before going. Daily 10:00–22:00. <a href="https://www.watsons.co.th/en/store/wtcth_819_TH">Watsons ICONSIAM</a> · <a href="https://www.google.com/maps/search/?api=1&query=Watsons+ICONSIAM+Bangkok">Map</a></p>
+<p><strong>Beautrium, M floor, unit M05.</strong> Official Flower Knows Thailand partner, 7 branches nationwide. Best in-mall bet. Daily 10:00–22:00. <a href="https://thebeautrium.com/store_locations">Beautrium stores</a></p>
+<p><strong>Watsons, 5F, shop 502.</strong> Lists 4 Flower Knows items online; in-store stock can be spotty. Call 065-512-2060 to check before going. Daily 10:00–22:00. <a href="https://www.watsons.co.th/en/store/wtcth_819_TH">Watsons ICONSIAM</a></p>
 <p><strong>Dyson</strong></p>
-<p><strong>Dyson Store, 4F, unit 407/1.</strong> Moved to a new spot on 4F in Aug 2026, so older maps may show the old location. Carries the hair range (Supersonic, Airwrap and more), with live demos and Dyson Experts to help. Hair products bought there can get a name stamped on the presentation case. No separate styling bar is listed. Daily 10:00–22:00. Phone 084-329-6331 (Dyson); the ICONSIAM directory lists 02-437-4714. <a href="https://www.dyson.co.th/en-TH/stores">Dyson stores</a> · <a href="https://iconsiam.com/en/shopping/dyson">ICONSIAM: Dyson</a> · <a href="https://www.google.com/maps/search/?api=1&query=Dyson+Store+ICONSIAM+Bangkok">Map</a></p>
+<p><strong>Dyson Store, 4F, unit 407/1.</strong> Moved to a new spot on 4F in Aug 2026, so older maps may show the old location. Carries the hair range (Supersonic, Airwrap and more), with live demos and Dyson Experts to help. Hair products bought there can get a name stamped on the presentation case. No separate styling bar is listed. Daily 10:00–22:00. Phone 084-329-6331 (Dyson); the ICONSIAM directory lists 02-437-4714. <a href="https://www.dyson.co.th/en-TH/stores">Dyson stores</a> · <a href="https://iconsiam.com/en/shopping/dyson">ICONSIAM: Dyson</a></p>
 <p><strong>Chocolatiers</strong></p>
-<p><strong>Läderach, M floor, unit M20/2.</strong> Swiss chocolatier; this is almost certainly the "la der rach" on our list. FrischSchoggi (fresh chocolate broken off the block) and pralines. Not halal-certified, but Läderach Thailand says it does not import any products with alcohol or gelatin. Daily 10:00–22:00. Phone 02-502-7932. <a href="https://thai.laderach.com/boutiques">Läderach boutiques</a> · <a href="https://www.google.com/maps/search/?api=1&query=Laderach+ICONSIAM+Bangkok">Map</a></p>
-<p><strong>Royce', G floor, inside Siam Takashimaya.</strong> Japanese chocolate from Hokkaido: Nama Chocolate, Potatochip Chocolate, cookies. <strong>Skip the alcohol flavors:</strong> Nama Chocolate Champagne (made with champagne), Nama Chocolate Au Lait (Cherry Marnier liqueur) and Nama Chocolate Matcha (contains liquor). Safer picks: Nama Mild Milk, Mild White, Mild Cacao, Ghana Bitter and Gianduja. Check the label on mixed boxes. No halal certification stated. Daily 10:00–22:00. Phone 092-271-2096. <a href="https://www.royceth.com/branch.html">Royce' branches</a> · <a href="https://www.google.com/maps/search/?api=1&query=Royce%27+Siam+Takashimaya+ICONSIAM+Bangkok">Map</a></p>
+<p><strong>Läderach, M floor, unit M20/2.</strong> Swiss chocolatier; this is almost certainly the "la der rach" on our list. FrischSchoggi (fresh chocolate broken off the block) and pralines. Not halal-certified, but Läderach Thailand says it does not import any products with alcohol or gelatin. Daily 10:00–22:00. Phone 02-502-7932. <a href="https://thai.laderach.com/boutiques">Läderach boutiques</a></p>
+<p><strong>Royce', G floor, inside Siam Takashimaya.</strong> Japanese chocolate from Hokkaido: Nama Chocolate, Potatochip Chocolate, cookies. <strong>Skip the alcohol flavors:</strong> Nama Chocolate Champagne (made with champagne), Nama Chocolate Au Lait (Cherry Marnier liqueur) and Nama Chocolate Matcha (contains liquor). Safer picks: Nama Mild Milk, Mild White, Mild Cacao, Ghana Bitter and Gianduja. Check the label on mixed boxes. No halal certification stated. Daily 10:00–22:00. Phone 092-271-2096. <a href="https://www.royceth.com/branch.html">Royce' branches</a></p>
 <p>No Godiva, La Maison du Chocolat, Lindt or Pierre Marcolini shop is listed at ICONSIAM.</p>
 <p><strong>Birkenstock</strong></p>
-<p><strong>Birkenstock, 1st floor (1F, near Rassada Hall).</strong> Adeel: look here for orthopedic shoes. Open daily 10:00–22:00. Tel +66 90 906 2858. Official distributor store list: <a href="https://ikonthailand.com/eng/store-location">IKON Thailand stores</a> · <a href="https://www.google.com/maps/search/?api=1&query=Birkenstock+ICONSIAM+Bangkok">Map</a>. The IKON list currently shows this store on floor 1, 10:00–21:00; the ICONSIAM directory lists Floor 2F and 10:00–22:00, so call ahead.</p>
+<p><strong>Birkenstock, 1st floor (1F, near Rassada Hall).</strong> Adeel: look here for orthopedic shoes. Open daily 10:00–22:00. Tel +66 90 906 2858. Official distributor store list: <a href="https://ikonthailand.com/eng/store-location">IKON Thailand stores</a>. The IKON list currently shows this store on floor 1, 10:00–21:00; the ICONSIAM directory lists Floor 2F and 10:00–22:00, so call ahead.</p>
 <p><strong>Swim trunks</strong></p>
 <p>Buy loose swim trunks / board shorts in Bangkok for the second half of the trip (Krabi and Phuket beach and boat days).</p>
-<p><strong>Pick: Quiksilver, 3rd floor.</strong> Board shorts and loose trunks. <a href="https://quiksilver.co.th/en/storeslist/">Quiksilver stores</a> · <a href="https://www.google.com/maps/search/?api=1&query=Quiksilver+ICONSIAM+Bangkok">Map</a></p>
-<p><strong>Runner-up: UNIQLO, 2nd floor (rooms 201-202), 10:00–22:00.</strong> Basic loose swim shorts. <a href="https://map.uniqlo.com/th/en/detail/11400050">UNIQLO ICONSIAM</a> · <a href="https://www.google.com/maps/search/?api=1&query=UNIQLO+ICONSIAM+Bangkok">Map</a></p>
-<p><strong>Last: Speedo, 3rd floor.</strong> Also carries some board shorts/watershorts, but mostly fitted swimwear. <a href="https://www.google.com/maps/search/?api=1&query=Speedo+ICONSIAM+Bangkok">Map</a></p>
+<p><strong>Pick: Quiksilver, 3rd floor.</strong> Board shorts and loose trunks. <a href="https://quiksilver.co.th/en/storeslist/">Quiksilver stores</a></p>
+<p><strong>Runner-up: UNIQLO, 2nd floor (rooms 201-202), 10:00–22:00.</strong> Basic loose swim shorts. <a href="https://map.uniqlo.com/th/en/detail/11400050">UNIQLO ICONSIAM</a></p>
+<p><strong>Last: Speedo, 3rd floor.</strong> Also carries some board shorts/watershorts, but mostly fitted swimwear.</p>
 <p class="place-credit">Photo: Slyronit, CC BY-SA 4.0, via Wikimedia Commons.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
 </div>
 </details>
 <details class="place-card" id="place-siam">
 <summary aria-expanded="false">
-<img src="images/bangkok-siam-center.webp" alt="Siam Center, Bangkok. Photo: DvTor8303, CC0, Wikimedia Commons." width="600" height="400" loading="lazy" />
+<img src="images/bangkok-siam-center.webp" alt="Siam Center, Bangkok. Photo: DvTor8303, CC0, Wikimedia Commons." width="600" height="802" loading="lazy" />
 <span class="place-citylab">Bangkok</span>
 <h3>Siam Square / Siam Center</h3>
 <span class="place-blurb">Beauty shops</span>
 <span class="place-tag">Scheduled · Mon 11 Jan, about 13:15</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~5 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~15 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~5 min drive from Sheraton</p>
+<p class="drive">~15 min drive from Sheraton</p>
+<p class="place-mapline"><a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Siam+Center+Bangkok" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 <p><strong>Siam Square / Siam Center — Bangkok</strong></p>
-<p><strong>EVEANDBOY The Underground, Siam Square One, LG floor.</strong> 12 Bangkok branches stock Sweetie Bear + Shell's Jewel collections. Past pop-up: Sweetie Bear, Jan 3–16, 2026. <a href="https://www.google.com/maps/search/?api=1&query=EVEANDBOY+The+Underground+Siam+Square+One">Map</a></p>
+<p><strong>EVEANDBOY The Underground, Siam Square One, LG floor.</strong> 12 Bangkok branches stock Sweetie Bear + Shell's Jewel collections. Past pop-up: Sweetie Bear, Jan 3–16, 2026.</p>
 <p><strong>Nearby:</strong> EVEANDBOY Centerpoint Siam Square (flagship) and Beautrium Siam Square Soi 7 flagship (430/41 Soi 7). <a href="https://www.google.com/maps/search/?api=1&query=EVEANDBOY+Centerpoint+Siam+Square">Map: EVEANDBOY Centerpoint</a> · <a href="https://www.google.com/maps/search/?api=1&query=BEAUTRIUM+Siam+Square+Soi+7">Map: Beautrium Soi 7</a></p>
-<p><strong>Konvy, Siam Center, M floor.</strong> Official Flower Knows Thailand partner, 3 branches. <a href="https://www.google.com/maps/search/?api=1&query=Konvy+Siam+Center+Bangkok">Map</a></p>
+<p><strong>Konvy, Siam Center, M floor.</strong> Official Flower Knows Thailand partner, 3 branches.</p>
 
 <p class="place-credit">Photo: DvTor8303, CC0, via Wikimedia Commons.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -364,18 +369,19 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 </details>
 <details class="place-card" id="place-centralworld">
 <summary aria-expanded="false">
-<img src="images/bangkok-centralworld.webp" alt="CentralWorld, Bangkok. Photo: Supanut Arunoprayote, CC BY 4.0, Wikimedia Commons." width="600" height="400" loading="lazy" />
+<img src="images/bangkok-centralworld.webp" alt="CentralWorld, Bangkok. Photo: Supanut Arunoprayote, CC BY 4.0, Wikimedia Commons." width="600" height="338" loading="lazy" />
 <span class="place-citylab">Bangkok</span>
 <h3>CentralWorld</h3>
 <span class="place-blurb">Beauty and chocolate</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~10 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~20 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~10 min drive from Sheraton</p>
+<p class="drive">~20 min drive from Sheraton</p>
+<p class="place-mapline"><a class="place-map" href="https://www.google.com/maps/search/?api=1&query=centralwOrld+Bangkok" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 <p><strong>CentralWorld (Ratchadamri) — Bangkok</strong></p>
-<p><strong>Beautrium, 2F, units B214/2 and B215.</strong> <a href="https://thebeautrium.com/store_locations">Beautrium stores</a> · <a href="https://www.google.com/maps/search/?api=1&query=BEAUTRIUM+centralwOrld+Bangkok">Map</a></p>
-<p><strong>KIS Beauty Store, 5th floor</strong> (our notes said 2F; brand store listings put KIS on the 5th floor). Official partner (3 branches); past pop-up: Sweetie Bear, through Oct 31. <a href="https://www.google.com/maps/search/?api=1&query=KIS+Beauty+Store+centralwOrld+Bangkok">Map</a></p>
+<p><strong>Beautrium, 2F, units B214/2 and B215.</strong> <a href="https://thebeautrium.com/store_locations">Beautrium stores</a></p>
+<p><strong>KIS Beauty Store, 5th floor</strong> (our notes said 2F; brand store listings put KIS on the 5th floor). Official partner (3 branches); past pop-up: Sweetie Bear, through Oct 31.</p>
 <p><strong>Royce', 3F</strong> (extra chocolate stop). Phone 098-898-5316. Daily 10:00–21:00. <a href="https://www.royceth.com/branch.html">Royce' branches</a></p>
 
 <p class="place-credit">Photo: Supanut Arunoprayote, CC BY 4.0, via Wikimedia Commons.</p>
@@ -389,11 +395,11 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <h3>JODD Fairs</h3>
 <span class="place-blurb">Night market</span>
 <span class="place-tag">Scheduled · Sun 10 Jan, ~18:00</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~15 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~30 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~15 min drive from Sheraton</p>
-<p><strong>Sun 10 Jan, evening around 18:00: JODD Fairs night market, Bangkok — PLANNED, walk-in.</strong> NEW LOCATION: JODD Fairs Ratchada, Ratchadaphisek Road beside Big C Place Ratchadaphisek (Din Daeng / Huai Khwang), 3-minute walk from MRT Thailand Cultural Centre Exit 4. Open daily 17:00–01:00, about 800 stalls. About 30–40 min from the Sheraton by Grab. Note: the old site behind Central Rama 9 closed in January 2025 and some maps still show it, so check the pin says Ratchadaphisek / Thailand Cultural Centre. <strong>Halal flag:</strong> the famous Leng Saap 'volcano ribs' are pork and beer is everywhere; look for halal-signed stalls. <a href="https://www.google.com/maps/search/?api=1&query=JODD+Fairs+Ratchada+Ratchadaphisek+Thailand+Cultural+Centre">Map</a></p>
+<p class="drive">~30 min drive from Sheraton</p>
+<p><strong>Sun 10 Jan, evening around 18:00: JODD Fairs night market, Bangkok — PLANNED, walk-in.</strong> NEW LOCATION: JODD Fairs Ratchada, Ratchadaphisek Road beside Big C Place Ratchadaphisek (Din Daeng / Huai Khwang), 3-minute walk from MRT Thailand Cultural Centre Exit 4. Open daily 17:00–01:00, about 800 stalls. Google Maps driving check, Fri 25 Dec 2026 at 3:00 PM: about 28 min and 11.7 km from the Sheraton. Note: the old site behind Central Rama 9 closed in January 2025 and some maps still show it, so check the pin says Ratchadaphisek / Thailand Cultural Centre. <strong>Halal flag:</strong> the famous Leng Saap 'volcano ribs' are pork and beer is everywhere; look for halal-signed stalls. <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=JODD+Fairs+Ratchada+Bangkok" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 
 <p class="place-credit">Photo: BLISS TRAVEL, JODD Fairs Ratchada guide.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -406,11 +412,11 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <h3>Chocolate Ville</h3>
 <span class="place-blurb">Themed restaurant</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~30 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~50 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~30 min drive from Sheraton</p>
-<p><strong>Chocolate Ville — Bangkok.</strong> Themed outdoor restaurant, 23/1-16 Prasert-Manukit Rd, Ram Inthra, Khan Na Yao, Bangkok 10230. Official hours: Monday–Friday 15:00–00:00; weekends and public holidays 14:00–00:00. Best at sunset. About 30 km from the Royal Orchid Sheraton. Google Maps driving check on 23 Dec 2026: about 29 km and about 35 min; allow longer in traffic. Status: idea, not scheduled. <strong>Halal flag:</strong> not halal; serves pork and alcohol, choose carefully. The official 2026 restaurant menu lists grilled pork neck and a pulled pork burger, plus draught beer, whiskey, tequila, and vodka. The restaurant's Muslim-friendly menu says no pork, lard, or alcohol is used in cooking, and that the restaurant is not Halal-certified. <a href="https://www.instagram.com/share/FQ0y_u0KK">Reel</a> · <a href="https://chocolateville.co.th/">Website</a> · <a href="https://www.google.com/maps/search/?api=1&query=Chocolate+Ville+23%2F1-16+Prasert-Manukit+Rd+Bangkok">Map</a></p>
+<p class="drive">~50 min drive from Sheraton</p>
+<p><strong>Chocolate Ville — Bangkok.</strong> Themed outdoor restaurant, 23/1-16 Prasert-Manukit Rd, Ram Inthra, Khan Na Yao, Bangkok 10230. Official hours: Monday–Friday 15:00–00:00; weekends and public holidays 14:00–00:00. Best at sunset. Google Maps driving check, Fri 25 Dec 2026 at 3:00 PM: about 50 min and 29.3 km from the Royal Orchid Sheraton. Typical range that afternoon was 40 min to 1 hr 15 min. Status: idea, not scheduled. <strong>Halal flag:</strong> not halal; serves pork and alcohol, choose carefully. The official 2026 restaurant menu lists grilled pork neck and a pulled pork burger, plus draught beer, whiskey, tequila, and vodka. The restaurant's Muslim-friendly menu says no pork, lard, or alcohol is used in cooking, and that the restaurant is not Halal-certified. <a href="https://www.instagram.com/share/FQ0y_u0KK">Reel</a> · <a href="https://chocolateville.co.th/">Website</a> · <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Chocolate+Ville+Bangkok" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 
 <p class="place-credit">Photo: Chocolate Ville, chocolateville.co.th.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -427,11 +433,11 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <h3>MAYA</h3>
 <span class="place-blurb">Shopping mall</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~5 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~15 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~5 min drive from Phra Singh Village</p>
-<p><strong>Pick: <a href="https://mayashoppingcenter.com/en/">MAYA Lifestyle Shopping Center</a> — Chiang Mai.</strong> The big modern mall at the north end of Nimmanhaemin Road, Huay Kaew Road. Daily 10:00–22:00 (JNTO). About 3 km north of the Old City, roughly 10–15 min by Grab (our estimate). <a href="https://www.google.com/maps/search/?api=1&query=MAYA+Lifestyle+Shopping+Center+Chiang+Mai">Map</a></p>
+<p class="drive">~15 min drive from Phra Singh Village</p>
+<p><strong>Pick: <a href="https://mayashoppingcenter.com/en/">MAYA Lifestyle Shopping Center</a> — Chiang Mai.</strong> The big modern mall at the north end of Nimmanhaemin Road, Huay Kaew Road. Daily 10:00–22:00 (JNTO). Google Maps driving check, Fri 25 Dec 2026 at 3:00 PM: about 14 min and 3.4 km from Phra Singh Village. <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=MAYA+Lifestyle+Shopping+Center+Chiang+Mai" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 
 <p class="place-credit">Photo: MAYA Lifestyle Shopping Center.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -439,16 +445,16 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 </details>
 <details class="place-card" id="place-onenimman">
 <summary aria-expanded="false">
-<img src="images/chiang-mai-one-nimman.webp" alt="One Nimman, Chiang Mai. Photo: F.Borromini, CC BY-SA 4.0, Wikimedia Commons." width="600" height="400" loading="lazy" />
+<img src="images/chiang-mai-one-nimman.webp" alt="One Nimman, Chiang Mai. Photo: F.Borromini, CC BY-SA 4.0, Wikimedia Commons." width="600" height="450" loading="lazy" />
 <span class="place-citylab">Chiang Mai</span>
 <h3>One Nimman</h3>
 <span class="place-blurb">Open-air shopping</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~5 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~10 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~5 min drive from Phra Singh Village</p>
-<p><strong>Runner-up: <a href="https://www.onenimman.com/en/contact-us/">One Nimman</a> — Chiang Mai.</strong> Open-air shopping, crafts and cafés on Nimmanhaemin Soi 1. Daily 11:00–21:00; its night market zone stays open until 22:00. Next to MAYA. <a href="https://www.google.com/maps/search/?api=1&query=One+Nimman+Chiang+Mai">Map</a></p>
+<p class="drive">~10 min drive from Phra Singh Village</p>
+<p><strong>Runner-up: <a href="https://www.onenimman.com/en/contact-us/">One Nimman</a> — Chiang Mai.</strong> Open-air shopping, crafts and cafés on Nimmanhaemin Soi 1. Daily 11:00–21:00; its night market zone stays open until 22:00. Next to MAYA. <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=One+Nimman+Chiang+Mai" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 
 <p class="place-credit">Photo: F.Borromini, CC BY-SA 4.0, via Wikimedia Commons.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -456,16 +462,16 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 </details>
 <details class="place-card" id="place-bazaar">
 <summary aria-expanded="false">
-<img src="images/chiang-mai-night-bazaar.webp" alt="Chiang Mai Night Bazaar. Photo: calflier001, CC BY-SA 2.0, Wikimedia Commons." width="600" height="400" loading="lazy" />
+<img src="images/chiang-mai-night-bazaar.webp" alt="Chiang Mai Night Bazaar. Photo: calflier001, CC BY-SA 2.0, Wikimedia Commons." width="600" height="450" loading="lazy" />
 <span class="place-citylab">Chiang Mai</span>
 <h3>Night Bazaar</h3>
 <span class="place-blurb">Night market</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~5 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~15 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~5 min drive from Phra Singh Village</p>
-<p><strong>Pick: Chiang Mai Night Bazaar — Chiang Mai.</strong> Nightly market along Chang Klan Road, about 18:00 to midnight; street stalls thin out from about 22:30. East of the Old City, a short Grab from Phra Singh Village. <strong>Halal:</strong> the Ban Haw (Yunnanese Muslim) quarter is just off it. Halal Street, on Charoen Prathet Soi 1 by Ban Haw Mosque, has halal khao soi, khao mok biryani, satay and roti, and Anusarn Market at the south end of the Night Bazaar also has halal restaurants. Open every night you're there (Tue 12 to Thu 14). <a href="https://www.google.com/maps/search/?api=1&query=Chiang+Mai+Night+Bazaar">Map</a></p>
+<p class="drive">~15 min drive from Phra Singh Village</p>
+<p><strong>Pick: Chiang Mai Night Bazaar — Chiang Mai.</strong> Nightly market along Chang Klan Road, about 18:00 to midnight; street stalls thin out from about 22:30. East of the Old City, a short Grab from Phra Singh Village. <strong>Halal:</strong> the Ban Haw (Yunnanese Muslim) quarter is just off it. Halal Street, on Charoen Prathet Soi 1 by Ban Haw Mosque, has halal khao soi, khao mok biryani, satay and roti, and Anusarn Market at the south end of the Night Bazaar also has halal restaurants. Open every night you're there (Tue 12 to Thu 14). <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Chiang+Mai+Night+Bazaar" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 <p>The famous walking streets don't fall on your dates: the Sunday Walking Street on Ratchadamnoen Road (Sundays about 17:00–22:00) and the Saturday Walking Street on Wualai Road (Saturdays about 17:00–22:00). <strong>Skip:</strong> Chang Phuak Gate night market (nightly, about 17:00–24:00) is known for its braised pork leg stall and is pork-heavy.</p>
 
 <p class="place-credit">Photo: calflier001, CC BY-SA 2.0, via Wikimedia Commons.</p>
@@ -479,11 +485,11 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <h3>Kad Ban Hor</h3>
 <span class="place-blurb">Friday market</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~5 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~15 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~5 min drive from Phra Singh Village</p>
-<p><strong>Runner-up: Kad Ban Hor (Friday Yunnan Market) — Chiang Mai.</strong> Weekly Friday market of the Yunnanese Muslim community, held at the Plearn Market side of Chang Klan Road near the Night Bazaar since 2025. Falls on <strong>Fri 15 Jan</strong>, your last morning in Chiang Mai before FD3076 to Krabi; Friday is also when the lane by the mosque holds its midday street fair. Hours unpublished, so unverified. <a href="https://www.google.com/maps/search/?api=1&query=Kad+Ban+Hor+Friday+Market+Chiang+Mai">Map</a></p>
+<p class="drive">~15 min drive from Phra Singh Village</p>
+<p><strong>Runner-up: Kad Ban Hor (Friday Yunnan Market) — Chiang Mai.</strong> Weekly Friday market of the Yunnanese Muslim community, held at the Plearn Market side of Chang Klan Road near the Night Bazaar since 2025. Falls on <strong>Fri 15 Jan</strong>, your last morning in Chiang Mai before FD3076 to Krabi; Friday is also when the lane by the mosque holds its midday street fair. Hours unpublished, so unverified. <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Kad+Ban+Hor+Plearn+Market+Chiang+Mai" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 
 <p class="place-credit">Photo: KRUA.CO, Kad Ban Hor at the relocated Friday market.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -496,11 +502,12 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <h3>Land of Angels</h3>
 <span class="place-blurb">Mae Taeng</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~40 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~65 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~40 min drive from Phra Singh Village</p>
-<p><strong>Land of Angels — Chiang Mai.</strong> 288 Dantewada, San Mahaphon, Mae Taeng District, Chiang Mai 50150. <a href="https://maps.app.goo.gl/M5v8BaGb3KKatJQ1A">Google Maps</a>. About a 48-minute drive from Phra Singh Village (our Chiang Mai hotel) without traffic, per Google Maps. Status: idea, not booked, no day assigned.</p>
+<p class="drive">~65 min drive from Phra Singh Village</p>
+<p class="place-mapline"><a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Land+of+Angels+Waterfall+Park+Mae+Taeng" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
+<p><strong>Land of Angels — Chiang Mai.</strong> 288 Dantewada, San Mahaphon, Mae Taeng District, Chiang Mai 50150. Google Maps driving check, Fri 25 Dec 2026 at 3:00 PM: about 1 hr 5 min from Phra Singh Village. Status: idea, not booked, no day assigned.</p>
 
 <p class="place-credit">Photo: Google Maps place photo, Land of Angels Waterfall Park.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -513,11 +520,12 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <h3>Early Owls</h3>
 <span class="place-blurb">Cafe</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~5 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~15 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~5 min drive from Phra Singh Village</p>
-<p><strong>Early Owls — Chiang Mai.</strong> Cafe, 13 Muan Dam Pra Kot Rd, Chang Phueak, Mueang Chiang Mai District, Chiang Mai 50300. <a href="https://maps.app.goo.gl/6zkPoYdeEEReDWEy5">Google Maps</a>. About a 9-minute drive from Phra Singh Village, per Google Maps. Status: idea, no day assigned. Food note: pork — published menus list bacon and eggs and bacon spaghetti. Halal status unverified. <a href="https://simplychiangmai.com/early-owls/">Simply Chiang Mai</a> · <a href="https://www.wongnai.com/restaurants/368908pw-early-owls/menu/items/6142834">Wongnai</a></p>
+<p class="drive">~15 min drive from Phra Singh Village</p>
+<p class="place-mapline"><a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Early+Owls+Chiang+Mai" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
+<p><strong>Early Owls — Chiang Mai.</strong> Cafe, 13 Muan Dam Pra Kot Rd, Chang Phueak, Mueang Chiang Mai District, Chiang Mai 50300. Google Maps driving check, Fri 25 Dec 2026 at 3:00 PM: about 14 min and 4.0 km from Phra Singh Village. Status: idea, no day assigned. Food note: pork — published menus list bacon and eggs and bacon spaghetti. Halal status unverified. <a href="https://simplychiangmai.com/early-owls/">Simply Chiang Mai</a> · <a href="https://www.wongnai.com/restaurants/368908pw-early-owls/menu/items/6142834">Wongnai</a></p>
 
 <p class="place-credit">Photo: Simply Chiang Mai.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -530,11 +538,11 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <h3>Claai Cafe</h3>
 <span class="place-blurb">Cafe and eatery</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~70 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~75 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~70 min drive from Phra Singh Village</p>
-<p><strong>Claai Cafe — Chiang Mai.</strong> Cafe and eatery, 4 2 Huai Kaeo, Mae On District, Chiang Mai 50130, in Ban Mae Lai. Google Maps showed Wednesday hours 9:00 AM–5:30 PM. Other listings say 09:00–17:00 and closed Tuesday. Phone +66 81 111 7841. Status: idea, not scheduled. Halal status unverified; pork and alcohol were not confirmed. <a href="https://www.instagram.com/share/FmmhF9GAN">Reel</a> · <a href="https://www.google.com/maps/search/?api=1&query=Claai+Cafe+Eatery+Mae+On+Chiang+Mai">Map</a> · <a href="https://www.wongnai.com/restaurants/478951MA">Wongnai</a></p>
+<p class="drive">~75 min drive from Phra Singh Village</p>
+<p><strong>Claai Cafe — Chiang Mai.</strong> Cafe and eatery, 4 2 Huai Kaeo, Mae On District, Chiang Mai 50130, in Ban Mae Lai. Google Maps showed Wednesday hours 9:00 AM–5:30 PM. Other listings say 09:00–17:00 and closed Tuesday. Phone +66 81 111 7841. Status: idea, not scheduled. Halal status unverified; pork and alcohol were not confirmed. <a href="https://www.instagram.com/share/FmmhF9GAN">Reel</a> · <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Claai+Cafe+Mae+On+Chiang+Mai" target="_blank" rel="noopener noreferrer">Google Maps</a> · <a href="https://www.wongnai.com/restaurants/478951MA">Wongnai</a></p>
 
 <p class="place-credit">Photo: Google Maps place photo, Claai Cafe & Eatery.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -547,11 +555,11 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <h3>Carp Café</h3>
 <span class="place-blurb">Hang Dong</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~10 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~25 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~10 min drive from Phra Singh Village</p>
-<p><strong>Carp Café — Chiang Mai.</strong> 118 Nong Kwai, Hang Dong, Chiang Mai 50230. About a 20–30 minute drive south of the Old City. Open daily 9:30 AM–11:00 PM. Google rating 4.0 (4,068 reviews), inexpensive. Phone 061 273 1444. Status: idea, not scheduled. Halal status unverified. <a href="https://www.google.com/maps/search/?api=1&query=Carp+Caf%C3%A9+Hang+Dong+Chiang+Mai">Map</a></p>
+<p class="drive">~25 min drive from Phra Singh Village</p>
+<p><strong>Carp Café — Chiang Mai.</strong> 118 Nong Kwai, Hang Dong, Chiang Mai 50230. Google Maps driving check, Fri 25 Dec 2026 at 3:00 PM: about 26 min and 11.4 km from Phra Singh Village. Open daily 9:30 AM–11:00 PM. Google rating 4.0 (4,068 reviews), inexpensive. Phone 061 273 1444. Status: idea, not scheduled. Halal status unverified. <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Carp+Cafe+Hang+Dong+Chiang+Mai" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 
 <p class="place-credit">Photo: Carp Cafe, carpcafe.com.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -568,11 +576,11 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <h3>Central Krabi</h3>
 <span class="place-blurb">Main mall</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~20 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~25 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~20 min drive from Avani</p>
-<p><strong>Pick: <a href="https://www.centralkrabi.com/en">Central Krabi</a> — Krabi.</strong> Krabi's main mall, opened Oct 2025 on Highway 4 in Krabi Yai, with 300+ brands, Tops supermarket and a cinema. Daily 10:00–21:00 (JNTO). About 25–30 min by road from Ao Nang. <a href="https://www.google.com/maps/search/?api=1&query=Central+Krabi">Map</a></p>
+<p class="drive">~25 min drive from Avani</p>
+<p><strong>Pick: <a href="https://www.centralkrabi.com/en">Central Krabi</a> — Krabi.</strong> Krabi's main mall, opened Oct 2025 on Highway 4 in Krabi Yai, with 300+ brands, Tops supermarket and a cinema. Daily 10:00–21:00 (JNTO). Google Maps driving check, Fri 25 Dec 2026 at 3:00 PM: about 26 min and 15.2 km from Avani. <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Central+Krabi" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 
 <p class="place-credit">Photo: Ketsiree Wongwan, via art4d.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -585,11 +593,11 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <h3>Vogue Shopping Center</h3>
 <span class="place-blurb">Department store</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~20 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~30 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~20 min drive from Avani</p>
-<p><strong>Runner-up: Vogue Shopping Center — Krabi.</strong> Older department store on Maharaj Road in Krabi Town, with a supermarket and everyday goods. Daily 10:00–21:00. About 18 km from Ao Nang. The weekend Walking Street sets up beside it. <a href="https://www.google.com/maps/search/?api=1&query=Vogue+Shopping+Center+Krabi+Town">Map</a></p>
+<p class="drive">~30 min drive from Avani</p>
+<p><strong>Runner-up: Vogue Shopping Center — Krabi.</strong> Older department store on Maharaj Road in Krabi Town, with a supermarket and everyday goods. Daily 10:00–21:00. Google Maps driving check, Fri 25 Dec 2026 at 3:00 PM: about 30 min and 16.8 km from Avani. The weekend Walking Street sets up beside it. <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Vogue+Shopping+Center+Krabi" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 
 <p class="place-credit">Photo: Google Maps place photo, Vogue Shopping Center.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -602,11 +610,11 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <h3>Krabi Town Walking Street</h3>
 <span class="place-blurb">Weekend night market</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~20 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~30 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~20 min drive from Avani</p>
-<p><strong>Pick: Krabi Town Walking Street — Krabi.</strong> Weekend night market on Soi Maharaj 8, Fri–Sun about 17:00–22:00: street food, crafts, batik and a music stage. Falls on <strong>Fri 15, Sat 16 and Sun 17 Jan</strong>. About 20–30 min from Ao Nang; songthaews back thin out after 18:00, so plan the ride home. <strong>Halal:</strong> Krabi Town is largely Muslim and many stalls have halal options; look for Muslim vendors and ask. No real bar scene. <a href="https://www.google.com/maps/search/?api=1&query=Krabi+Town+Walking+Street+Soi+Maharaj+8">Map</a></p>
+<p class="drive">~30 min drive from Avani</p>
+<p><strong>Pick: Krabi Town Walking Street — Krabi.</strong> Weekend night market on Soi Maharaj 8, Fri–Sun about 17:00–22:00: street food, crafts, batik and a music stage. Falls on <strong>Fri 15, Sat 16 and Sun 17 Jan</strong>. Google Maps driving check, Fri 25 Dec 2026 at 3:00 PM: about 30 min and 17.1 km from Avani; songthaews back thin out after 18:00, so plan the ride home. <strong>Halal:</strong> Krabi Town is largely Muslim and many stalls have halal options; look for Muslim vendors and ask. No real bar scene. <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Krabi+Walking+Street" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 
 <p class="place-credit">Photo: Christophe95, CC BY-SA 4.0, via Wikimedia Commons.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -619,11 +627,11 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <h3>Ao Nang Landmark Night Market</h3>
 <span class="place-blurb">Night market</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~5 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~10 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~5 min drive from Avani</p>
-<p><strong>Runner-up: Ao Nang Landmark Night Market — Krabi.</strong> Nightly, 17:00–23:00, opposite Nopparat Thara Beach beside the Landmark complex, about 2 km up Beach Road from mid-Ao Nang. Mostly food, plus clothes and souvenirs. <strong>Halal:</strong> halal food stalls are reported. <strong>Flag:</strong> pork skewers are sold, and there is a beer zone by the bar, so check where you sit. <a href="https://www.google.com/maps/search/?api=1&query=Ao+Nang+Landmark+Night+Market">Map</a></p>
+<p class="drive">~10 min drive from Avani</p>
+<p><strong>Runner-up: Ao Nang Landmark Night Market — Krabi.</strong> Nightly, 17:00–23:00, opposite Nopparat Thara Beach beside the Landmark complex. Google Maps driving check, Fri 25 Dec 2026 at 3:00 PM: about 8 min and 2.4 km from Avani. Mostly food, plus clothes and souvenirs. <strong>Halal:</strong> halal food stalls are reported. <strong>Flag:</strong> pork skewers are sold, and there is a beer zone by the bar, so check where you sit. <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Ao+Nang+Landmark+Night+Market" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 
 <p class="place-credit">Photo: Google Maps place photo, Ao Nang Landmark.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -640,6 +648,7 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 </summary>
 <div class="place-detail">
 <p class="drive">Needs a boat</p>
+<p class="place-mapline"><a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Hong+Islands+Krabi" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 <p>Sun 17 Jan: Hong Islands tour booked, Krabi, GetYourGuide GYGX7M2H7QXX. GetYourGuide PIN: tpmbQUH#. Pickup location: Avani Ao Nang Cliff Krabi Resort lobby, 328 Ao Nang, Muang, Krabi. Pickup window for the Ao Nang area: 08:00–08:30 AM (tour starts 9:00 AM). Be ready in the hotel lobby by 08:00. Reminder: eat breakfast at the hotel before the 08:00–08:30 lobby pickup. The exact pickup time is to be confirmed: the provider will contact them 1–2 days before (Jan 15–16). Drop-off is back at the same hotel. What to bring: swimwear and a towel. Expect spray, wear swimwear, and bring a dry bag. Lunch: the operator confirmed on WhatsApp that the lunch is halal ("Don't worry, we are Muslim").</p>
 <p class="place-credit">Photo: Wolfgang Holzem, CC BY-SA 4.0, via Wikimedia Commons.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -647,7 +656,7 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 </details>
 <details class="place-card" id="place-phiphi">
 <summary aria-expanded="false">
-<img src="images/krabi-phi-phi.webp" alt="Phi Phi Islands. Photo: Luxure, CC BY 3.0 au, Wikimedia Commons." width="600" height="400" loading="lazy" />
+<img src="images/krabi-phi-phi.webp" alt="Phi Phi Islands. Photo: Luxure, CC BY 3.0 au, Wikimedia Commons." width="600" height="398" loading="lazy" />
 <span class="place-citylab">Krabi</span>
 <h3>Phi Phi Islands</h3>
 <span class="place-blurb">Island boat tour</span>
@@ -656,6 +665,7 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 </summary>
 <div class="place-detail">
 <p class="drive">Needs a boat</p>
+<p class="place-mapline"><a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Phi+Phi+Islands+Krabi" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 <p>Mon 18 Jan: Phi Phi booked, Krabi, Thalassa Tour, GetYourGuide GYGBLG7LF524. GetYourGuide PIN: W62G1BL5. Pickup 7:45 AM at King Kitchen (876 Ao Nang). Leave the Avani+ Ao Nang Cliff by about 7:20 and eat breakfast at the hotel first. Tour starts 8:00 AM and runs until about 3:30 PM. Drop-off free to any Ao Nang hotel. Castaway was fully booked.</p>
 <p class="place-credit">Photo: Luxure, CC BY 3.0 au, via Wikimedia Commons.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -676,7 +686,7 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 </summary>
 <div class="place-detail">
 <p class="drive">~10 min drive from Ayara</p>
-<p><strong>~16:00–19:00 Cafe Phuket Viewpoint, Phuket — sunset cafe. PLANNED, walk-in.</strong> No reservation needed. 255 Phrabaramee Rd, Patong, Kathu, Phuket 83150 (coast road between Kamala and Patong, about 15 min by Grab from Ayara Kamala). Open daily 10:30–19:30; sunset around 18:20. Arrive before 16:00 for the lower sunset terrace. Cash only. Minimum 1 food + 1 drink per person (or a 200–300 THB seat fee). Drinks about 150–400 THB, food 250–500 THB. Swing photo about 100 THB. <strong>Halal flag:</strong> not halal and serves cocktails; stick to coffee, mocktails, smoothies and the vegetarian/vegan or seafood dishes. <a href="https://www.google.com/maps/search/?api=1&query=Cafe+Phuket+Viewpoint+255+Phrabaramee+Rd+Patong">Map</a></p>
+<p><strong>~16:00–19:00 Cafe Phuket Viewpoint, Phuket — sunset cafe. PLANNED, walk-in.</strong> No reservation needed. 255 Phrabaramee Rd, Patong, Kathu, Phuket 83150 (coast road between Kamala and Patong). Google Maps driving check, Fri 25 Dec 2026 at 3:00 PM: about 12 min and 5.8 km from Ayara Kamala. Open daily 10:30–19:30; sunset around 18:20. Arrive before 16:00 for the lower sunset terrace. Cash only. Minimum 1 food + 1 drink per person (or a 200–300 THB seat fee). Drinks about 150–400 THB, food 250–500 THB. Swing photo about 100 THB. <strong>Halal flag:</strong> not halal and serves cocktails; stick to coffee, mocktails, smoothies and the vegetarian/vegan or seafood dishes. <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Cafe+Phuket+Viewpoint" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 
 <p class="place-credit">Photo: Google Maps place photo, Cafe Phuket Viewpoint.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -689,11 +699,11 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <h3>Porto de Phuket</h3>
 <span class="place-blurb">Open-air mall</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~15 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~30 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~15 min drive from Ayara</p>
-<p><strong>Pick: Porto de Phuket — Phuket.</strong> Open-air mall in Cherngtalay next to Boat Avenue and Bang Tao, with Central Food Hall, Jim Thompson and Boots. Daily 10:00–22:00. Just north of Kamala, a short Grab. <a href="https://www.google.com/maps/search/?api=1&query=Porto+de+Phuket">Map</a></p>
+<p class="drive">~30 min drive from Ayara</p>
+<p><strong>Pick: Porto de Phuket — Phuket.</strong> Open-air mall in Cherngtalay next to Boat Avenue and Bang Tao, with Central Food Hall, Jim Thompson and Boots. Daily 10:00–22:00. Google Maps driving check, Fri 25 Dec 2026 at 3:00 PM: about 30 min and 12.1 km from Ayara Kamala. <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Porto+de+Phuket" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 
 <p class="place-credit">Photo: Google Maps place photo, Porto de Phuket.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -701,16 +711,16 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 </details>
 <details class="place-card" id="place-central-phuket">
 <summary aria-expanded="false">
-<img src="images/phuket-central-phuket.webp" alt="Central Phuket. Photo: Deepak-nsk, CC0, Wikimedia Commons." width="600" height="400" loading="lazy" />
+<img src="images/phuket-central-phuket.webp" alt="Central Phuket. Photo: Deepak-nsk, CC0, Wikimedia Commons." width="600" height="450" loading="lazy" />
 <span class="place-citylab">Phuket</span>
 <h3>Central Phuket</h3>
 <span class="place-blurb">Shopping mall</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~25 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~45 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~25 min drive from Ayara</p>
-<p><strong>Runner-up: <a href="https://centralphuket.com/en/our-services">Central Phuket</a> — Phuket.</strong> The island's biggest mall (Festival and Floresta). Daily 10:00–22:00. About 18 km, roughly 32 min from Kamala Beach. <a href="https://www.google.com/maps/search/?api=1&query=Central+Phuket">Map</a></p>
+<p class="drive">~45 min drive from Ayara</p>
+<p><strong>Runner-up: <a href="https://centralphuket.com/en/our-services">Central Phuket</a> — Phuket.</strong> The island's biggest mall (Festival and Floresta). Daily 10:00–22:00. Google Maps driving check, Fri 25 Dec 2026 at 3:00 PM: about 45 min and 19.5 km from Ayara Kamala. <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Central+Phuket" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 
 <p class="place-credit">Photo: Deepak-nsk, CC0, via Wikimedia Commons.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -723,11 +733,11 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <h3>Kamala Market</h3>
 <span class="place-blurb">Evening market</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~5 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~10 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~5 min drive from Ayara</p>
-<p><strong>Pick: Kamala Market — Phuket.</strong> Small evening market in a palm grove in north Kamala, opposite Phuket FantaSea: street food, fruit, clothes and souvenirs. Mon, Tue, Thu and Fri, 14:00–21:00. Falls on <strong>Thu 21 and Fri 22 Jan</strong>. Close to Ayara. <strong>Halal:</strong> Kamala village is mostly Muslim, with Muslim-owned halal places nearby, but check each stall. <a href="https://www.google.com/maps/search/?api=1&query=Kamala+Market+Phuket">Map</a></p>
+<p class="drive">~10 min drive from Ayara</p>
+<p><strong>Pick: Kamala Market — Phuket.</strong> Small evening market in a palm grove in north Kamala, opposite Phuket FantaSea: street food, fruit, clothes and souvenirs. Mon, Tue, Thu and Fri, 14:00–21:00. Falls on <strong>Thu 21 and Fri 22 Jan</strong>. Close to Ayara. <strong>Halal:</strong> Kamala village is mostly Muslim, with Muslim-owned halal places nearby, but check each stall. <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Kamala+Market+Phuket" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 
 <p class="place-credit">Photo: Vakantio travel diary, Kamala night market.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -740,11 +750,11 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <h3>Boat Avenue</h3>
 <span class="place-blurb">Friday market</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~15 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~35 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~15 min drive from Ayara</p>
-<p><strong>Runner-up: Boat Avenue Fun Friday market — Phuket.</strong> Friday evening market at Boat Avenue, Cherngtalay: street food, crafts and clothes, 16:00–21:00. Falls on <strong>Fri 22 Jan</strong>. North of Kamala, near Porto de Phuket. Ask vendors about halal; not confirmed. <a href="https://www.google.com/maps/search/?api=1&query=Boat+Avenue+Cherngtalay+Phuket">Map</a></p>
+<p class="drive">~35 min drive from Ayara</p>
+<p><strong>Runner-up: Boat Avenue Fun Friday market — Phuket.</strong> Friday evening market at Boat Avenue, Cherngtalay: street food, crafts and clothes, 16:00–21:00. Falls on <strong>Fri 22 Jan</strong>. North of Kamala, near Porto de Phuket. Ask vendors about halal; not confirmed. <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Boat+Avenue+Phuket" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 
 <p class="place-credit">Photo: Google Maps place photo, Boat Avenue.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -757,11 +767,11 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <h3>Hey! Mango</h3>
 <span class="place-blurb">Smoothie stand</span>
 <span class="place-tag idea">Idea</span>
-<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~30 min</span></span>
+<span class="place-actions"><span class="place-expand">Expand</span><span class="place-pill">~60 min</span></span>
 </summary>
 <div class="place-detail">
-<p class="drive">~30 min drive from Ayara</p>
-<p><strong>Hey! Mango — Phuket.</strong> Mango smoothie stand, 28 Rommanee Alley, Phuket Old Town, Talat Yai, Mueang Phuket 83000. Pair with a Phuket Old Town visit. Hours given with the reel: 10 AM–8 PM daily, until 9 PM on Sundays. Listings disagree: Google Maps showed Wednesday 10:30 AM–8:30 PM when checked on 23 Dec 2026. About 20 km from Ayara Kamala, roughly 35–45 min by Grab into Phuket Old Town. Google Maps driving check the same day: about 22 km and about 54 min from Ayara Kamala to Hey! Mango. The Sunday walking street is on Sundays; Phuket nights are Wed 20–Sat 23 Jan, so that market does not fall on those dates. The Lard Yai Sunday Walking Street in Phuket Old Town (Sundays 16:00–22:00) doesn't fall on your dates. Chillva Market in Phuket Town (Mon–Sat evenings, closed Sunday) is open on your nights, but it has container bars. Status: idea, not scheduled. Halal status unverified; pork or alcohol was not found for the stand itself. <a href="https://www.instagram.com/share/EV52deG5a">Reel</a> · <a href="https://www.google.com/maps/search/?api=1&query=Hey!+Mango+28+Rommanee+Alley+Phuket">Map</a></p>
+<p class="drive">~60 min drive from Ayara</p>
+<p><strong>Hey! Mango — Phuket.</strong> Mango smoothie stand, 28 Rommanee Alley, Phuket Old Town, Talat Yai, Mueang Phuket 83000. Pair with a Phuket Old Town visit. Hours given with the reel: 10 AM–8 PM daily, until 9 PM on Sundays. Listings disagree: Google Maps showed Wednesday 10:30 AM–8:30 PM when checked on 23 Dec 2026. Google Maps driving check, Fri 25 Dec 2026 at 3:00 PM: about 1 hr and 23.0 km from Ayara Kamala. The Sunday walking street is on Sundays; Phuket nights are Wed 20–Sat 23 Jan, so that market does not fall on those dates. The Lard Yai Sunday Walking Street in Phuket Old Town (Sundays 16:00–22:00) doesn't fall on your dates. Chillva Market in Phuket Town (Mon–Sat evenings, closed Sunday) is open on your nights, but it has container bars. Status: idea, not scheduled. Halal status unverified; pork or alcohol was not found for the stand itself. <a href="https://www.instagram.com/share/EV52deG5a">Reel</a> · <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Hey+Mango+Phuket" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
 
 <p class="place-credit">Photo: Google Maps place photo, Hey! Mango.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -987,14 +997,21 @@ const TL_DAYS = [
     var label = card.querySelector(".place-expand");
     if (summary) summary.setAttribute("aria-expanded", open ? "true" : "false");
     if (label) {
-      label.textContent = open ? "Collapse" : "Expand";
+      label.textContent = "Expand";
       label.setAttribute("aria-expanded", open ? "true" : "false");
+      label.hidden = open;
     }
     var end = card.querySelector(".place-collapse");
     if (end) end.setAttribute("aria-expanded", open ? "true" : "false");
   }
   document.querySelectorAll(".place-card").forEach(function (card) {
-    card.addEventListener("toggle", function () { sync(card); });
+    card.addEventListener("toggle", function () {
+      sync(card);
+      if (card.open) {
+        var end = card.querySelector(".place-collapse");
+        if (end) end.focus({preventScroll: true});
+      }
+    });
     sync(card);
   });
   document.addEventListener("click", function (e) {
