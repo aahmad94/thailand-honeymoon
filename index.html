@@ -62,7 +62,7 @@ h2{color:var(--ink);font-size:1.125rem;font-weight:600;margin:0;letter-spacing:-
 a.top{flex:0 0 auto;white-space:nowrap;font-size:.75rem;line-height:1.2;color:var(--muted);text-decoration:none;padding:4px 0}
 a.top:hover,a.top:focus{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){.fold-toggle::before{transition:none}}
-#booked,#booking-requested,#flights,#sleep,#move,#days,#timeline,#pictures,#potential,#shopping,#bangkok,#chiang-mai,#krabi,#phuket,#shop-bangkok,#shop-chiang-mai,#shop-krabi,#shop-phuket,#potential-bangkok,#potential-chiang-mai,#potential-phuket,[id^="day-"],[id^="pic"]{scroll-margin-top:112px}
+#booked,#booking-requested,#flights,#sleep,#move,#days,#timeline,#pictures,#potential,#shopping,#bangkok,#chiang-mai,#krabi,#phuket,#shop-bangkok,#shop-chiang-mai,#shop-krabi,#shop-phuket,#potential-bangkok,#potential-phuket,[id^="day-"],[id^="pic"]{scroll-margin-top:112px}
 tr[id]{scroll-margin-top:112px}
 @media (max-width:520px){
 .sec{gap:.4rem}
@@ -122,7 +122,8 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 }
 
 .places-wide{width:min(1120px,calc(100vw - 1.5rem));margin-left:calc(50% - min(560px,50vw - .75rem))}
-.place-city{margin:24px 0 12px;color:var(--ink);font-size:1rem;font-weight:600}
+.place-city{margin:24px 0 4px;color:var(--ink);font-size:1rem;font-weight:600}
+.place-city-line{margin:0 0 12px;color:var(--muted);font-size:.9rem}
 .place-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media (min-width:760px){.place-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (min-width:1040px){.place-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
@@ -159,7 +160,7 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <a href="#timeline">Timeline</a>
 <a href="#days">Days</a>
 <a href="#pictures">Pictures</a>
-<a href="#shopping">Places</a>
+<a href="#shopping">Scheduled places</a>
 <a href="#potential">Ideas</a>
 </div>
 </nav>
@@ -301,12 +302,13 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 </div>
 </section>
 <section class="fold" data-section="shopping" id="shopping">
-<div class="sec"><h2><button type="button" class="fold-toggle" id="shopping-title" aria-expanded="false" aria-controls="shopping-panel">Places of interest</button></h2><a class="top" href="#top">Back to top</a></div>
+<div class="sec"><h2><button type="button" class="fold-toggle" id="shopping-title" aria-expanded="false" aria-controls="shopping-panel">Scheduled places</button></h2><a class="top" href="#top">Back to top</a></div>
 <div class="fold-panel" id="shopping-panel" hidden>
 
 <div class="places-wide">
 <p class="place-note">Cards are grouped by trip order. Tap a card or Expand for the full notes. Collapse closes an open card. Drive times are OSRM driving routes from that city's stay, rounded to about 5 minutes. Islands that need a boat say so.</p>
 <h3 class="place-city" id="shop-bangkok">Bangkok</h3>
+<p class="place-city-line">Malls, a night market, and Chocolate Ville.</p>
 <div class="place-grid">
 <details class="place-card" id="place-iconsiam">
 <summary aria-expanded="false">
@@ -410,9 +412,8 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 </div>
 </details>
 </div>
-<div class="card place-note" id="bangkok-mon-11"><p><strong>Mon 11 Jan, Bangkok.</strong> Morning order: 1. Breakfast at the hotel: Feast restaurant, Royal Orchid Sheraton (Bangkok), served 6:30–10:30 AM. Suggest eating ~9:00 and leaving by ~10:15. 2. Arrival by 11:00 AM — FootCare Clinic by Dr. Cherdpong (Bangkok, Phra Nakhon). Address: 15-17 Prachathipatai Rd, Ban Phan Thom, Phra Nakhon, Bangkok 10200. Arranged via WhatsApp. Patient request APT-000206 (web ref VR-GVKDZ6G5). Same-day custom insoles with 4-hour express. Bring closed-heel shoes you wear regularly. No deposit. Estimated cost THB 7,500–8,500 ($219–248 / PKR 60,700–68,800). WhatsApp +66 88 828 2080. <a href="https://footcare-clinic.com/visit">Website</a>. Open daily 9:00–17:00. 3. Uber/Grab to Siam Square, ~25–40 min, arrive by about 13:15. 4. LABX 1:30 PM (moved from 1:00 per Adeel) — LABX Clinic, Siam Square One branch, 6th floor (Bangkok, near BTS Siam): nanofacial for Khadija, est. ~1–1.5h. Status: clinic admin was making the appointment; deposit (if any) not yet confirmed. Clinic hours 11:30 AM–7:00 PM. <a href="https://labxclinic.com/en/contact-us/">LABX</a> · <a href="https://www.google.com/maps/search/?api=1&query=LABX+Clinic+Siam+Square+One+6th+floor+Bangkok">Map</a>. 5. Around 3:00 PM — insole pickup at FootCare Clinic, before Wat Arun. Clinic closes at 5 PM. LABX est. ~1.5h ends around 15:00 at Siam, so this pickup and the 15:30 Wat Arun start are tight. 6. 15:30–17:30 — Wat Arun (Bangkok), PLANNED, not booked. Getting there: Chao Phraya express boat to Tha Tien, then the cross-river ferry. 7. 17:30–~18:30 (est.) — Sunset river boat back: cross-river ferry, then Chao Phraya boat back to either the Royal Orchid Sheraton (Si Phraya/River City pier) or ICONSIAM (decide on the day). Bangkok sunset ~6:10 PM in mid-January, catch it from the boat. The Riverside Faraya halal dinner cruise on Jan 11: not planned for now.</p>
-</div>
 <h3 class="place-city" id="shop-chiang-mai">Chiang Mai</h3>
+<p class="place-city-line">Malls, markets, and cafés near the Old City.</p>
 <div class="place-grid">
 <details class="place-card" id="place-maya">
 <summary aria-expanded="false">
@@ -457,6 +458,7 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <div class="place-detail">
 <p class="drive">~5 min drive from Phra Singh Village</p>
 <p><strong>Pick: Chiang Mai Night Bazaar — Chiang Mai.</strong> Nightly market along Chang Klan Road, about 18:00 to midnight; street stalls thin out from about 22:30. East of the Old City, a short Grab from Phra Singh Village. <strong>Halal:</strong> the Ban Haw (Yunnanese Muslim) quarter is just off it. Halal Street, on Charoen Prathet Soi 1 by Ban Haw Mosque, has halal khao soi, khao mok biryani, satay and roti, and Anusarn Market at the south end of the Night Bazaar also has halal restaurants. Open every night you're there (Tue 12 to Thu 14). <a href="https://www.google.com/maps/search/?api=1&query=Chiang+Mai+Night+Bazaar">Map</a></p>
+<p>The famous walking streets don't fall on your dates: the Sunday Walking Street on Ratchadamnoen Road (Sundays about 17:00–22:00) and the Saturday Walking Street on Wualai Road (Saturdays about 17:00–22:00). <strong>Skip:</strong> Chang Phuak Gate night market (nightly, about 17:00–24:00) is known for its braised pork leg stall and is pork-heavy.</p>
 
 <p class="place-credit">Photo: calflier001, CC BY-SA 2.0, via Wikimedia Commons.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
@@ -543,9 +545,8 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 </div>
 </details>
 </div>
-<div class="card place-note" id="potential-chiang-mai"><p>The famous walking streets don't fall on your dates: the Sunday Walking Street on Ratchadamnoen Road (Sundays about 17:00–22:00) and the Saturday Walking Street on Wualai Road (Saturdays about 17:00–22:00). <strong>Skip:</strong> Chang Phuak Gate night market (nightly, about 17:00–24:00) is known for its braised pork leg stall and is pork-heavy.</p>
-</div>
 <h3 class="place-city" id="shop-krabi">Krabi</h3>
+<p class="place-city-line">Town shops, the weekend market, and island boats.</p>
 <div class="place-grid">
 <details class="place-card" id="place-central-krabi">
 <summary aria-expanded="false">
@@ -643,6 +644,7 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 </details>
 </div>
 <h3 class="place-city" id="shop-phuket">Phuket</h3>
+<p class="place-city-line">A viewpoint café, malls, and Old Town stops.</p>
 <div class="place-grid">
 <details class="place-card" id="place-viewpoint">
 <summary aria-expanded="false">
@@ -734,32 +736,29 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 </summary>
 <div class="place-detail">
 <p class="drive">~30 min drive from Ayara</p>
-<p><strong>Hey! Mango — Phuket.</strong> Mango smoothie stand, 28 Rommanee Alley, Phuket Old Town, Talat Yai, Mueang Phuket 83000. Pair with a Phuket Old Town visit. Hours given with the reel: 10 AM–8 PM daily, until 9 PM on Sundays. Listings disagree: Google Maps showed Wednesday 10:30 AM–8:30 PM when checked on 23 Dec 2026. About 20 km from Ayara Kamala, roughly 35–45 min by Grab into Phuket Old Town. Google Maps driving check the same day: about 22 km and about 54 min from Ayara Kamala to Hey! Mango. The Sunday walking street is on Sundays; Phuket nights are Wed 20–Sat 23 Jan, so that market does not fall on those dates. Status: idea, not scheduled. Halal status unverified; pork or alcohol was not found for the stand itself. <a href="https://www.instagram.com/share/EV52deG5a">Reel</a> · <a href="https://www.google.com/maps/search/?api=1&query=Hey!+Mango+28+Rommanee+Alley+Phuket">Map</a></p>
+<p><strong>Hey! Mango — Phuket.</strong> Mango smoothie stand, 28 Rommanee Alley, Phuket Old Town, Talat Yai, Mueang Phuket 83000. Pair with a Phuket Old Town visit. Hours given with the reel: 10 AM–8 PM daily, until 9 PM on Sundays. Listings disagree: Google Maps showed Wednesday 10:30 AM–8:30 PM when checked on 23 Dec 2026. About 20 km from Ayara Kamala, roughly 35–45 min by Grab into Phuket Old Town. Google Maps driving check the same day: about 22 km and about 54 min from Ayara Kamala to Hey! Mango. The Sunday walking street is on Sundays; Phuket nights are Wed 20–Sat 23 Jan, so that market does not fall on those dates. The Lard Yai Sunday Walking Street in Phuket Old Town (Sundays 16:00–22:00) doesn't fall on your dates. Chillva Market in Phuket Town (Mon–Sat evenings, closed Sunday) is open on your nights, but it has container bars. Status: idea, not scheduled. Halal status unverified; pork or alcohol was not found for the stand itself. <a href="https://www.instagram.com/share/EV52deG5a">Reel</a> · <a href="https://www.google.com/maps/search/?api=1&query=Hey!+Mango+28+Rommanee+Alley+Phuket">Map</a></p>
 
 <p class="place-credit">Photo: Google Maps place photo, Hey! Mango.</p>
 <button type="button" class="place-collapse" aria-expanded="true">Collapse</button>
 </div>
 </details>
 </div>
-<div class="card place-note"><p>The Jan 21 elephant program is still being decided.</p>
-<p>The Lard Yai Sunday Walking Street in Phuket Old Town (Sundays 16:00–22:00) doesn't fall on your dates. Chillva Market in Phuket Town (Mon–Sat evenings, closed Sunday) is open on your nights, but it has container bars.</p>
-</div>
 <div class="card place-note"><p><strong>Online backup:</strong> Konvy / Shopee / Lazada / TikTok Shop (Flower Knows Thailand official).</p>
 <p>Flower Knows partner status and branch counts are from our notes and are unverified.</p>
 </div>
 <button type="button" class="fold-collapse">Collapse</button>
 </div>
-</section>
-
 </div>
-<div class="wrap"><section class="fold" data-section="potential" id="potential">
+</section>
+<section class="fold" data-section="potential" id="potential">
 <div class="sec"><h2><button type="button" class="fold-toggle" aria-expanded="false" aria-controls="potential-panel">Potential places of interest</button></h2><a class="top" href="#top">Back to top</a></div>
 <div class="fold-panel" id="potential-panel" hidden>
 
 <div class="card"><p>Not scheduled yet, just ideas. Chocolate Ville, Land of Angels, Early Owls, Claai Cafe, Carp Café, and Hey! Mango are in the city cards above, marked in their details.</p></div>
 <button type="button" class="fold-collapse">Collapse</button>
 </div>
-</section></div>
+</section>
+</div>
 <script>
 /* Timeline data sits next to the day-by-day schedule. Times are only those stated on this page. */
 const TL_START = 5 * 60;
