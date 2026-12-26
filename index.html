@@ -62,7 +62,9 @@ h2{color:var(--ink);font-size:1.125rem;font-weight:600;margin:0;letter-spacing:-
 a.top{flex:0 0 auto;white-space:nowrap;font-size:.75rem;line-height:1.2;color:var(--muted);text-decoration:none;padding:4px 0}
 a.top:hover,a.top:focus{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){.fold-toggle::before{transition:none}}
-#booked,#booking-requested,#flights,#sleep,#move,#days,#timeline,#pictures,#potential,#shopping,#bangkok,#chiang-mai,#krabi,#phuket,#shop-bangkok,#shop-chiang-mai,#shop-krabi,#shop-phuket,#potential-bangkok,#potential-phuket,[id^="day-"],[id^="pic"]{scroll-margin-top:112px}
+#booked,#booking-requested,#flights,#sleep,#move,#days,#timeline,#pictures,#potential,#shopping,#vat-refund,#bangkok,#chiang-mai,#krabi,#phuket,#shop-bangkok,#shop-chiang-mai,#shop-krabi,#shop-phuket,#potential-bangkok,#potential-phuket,[id^="day-"],[id^="pic"]{scroll-margin-top:112px}
+.card ul{margin:8px 0;padding-left:1.2rem}
+.card li{margin:4px 0}
 tr[id]{scroll-margin-top:112px}
 @media (max-width:520px){
 .sec{gap:.4rem}
@@ -166,6 +168,7 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 <a href="#days">Days</a>
 <a href="#pictures">Pictures</a>
 <a href="#shopping">Places</a>
+<a href="#vat-refund">VAT refund</a>
 </div>
 </nav>
 <div class="wrap">
@@ -885,6 +888,25 @@ html[data-theme="dark"] .tl-swatch.planned{background:#111111;border-color:#a3a3
 </div>
 <button type="button" class="fold-collapse">Collapse</button>
 </div>
+</div>
+</section>
+<section class="fold" data-section="vat-refund" id="vat-refund">
+<div class="sec"><h2><button type="button" class="fold-toggle" aria-expanded="false" aria-controls="vat-refund-panel">VAT refund</button></h2><a class="top" href="#top">Back to top</a></div>
+<div class="fold-panel" id="vat-refund-panel" hidden>
+<div class="card">
+<p>Shop only at stores showing a "VAT Refund for Tourists" sign. Spend at least ฿2,000 ($58 / PKR 16,200) at one store on the same day, including VAT. Show your passport when you pay and ask for the P.P.10 (or e-P.P.10) form plus the original tax invoice. Check the passport name and number on them. Adeel and Khadija each claim under their own passport. Goods must leave Thailand within 60 days of purchase.</p>
+<p>Claim at Suvarnabhumi (BKK) on Sat Jan 23, not Phuket. TG208 from HKT is domestic. The claim happens before the international flight TG345 (BKK 18:25 → LHE). The layover is about 3h15 (arrive 15:10).</p>
+<p>At the airport:</p>
+<ul>
+<li>If all claimed goods total less than ฿20,000 ($584 / PKR 161,800), no customs stamp is needed. After passport control, hand the forms and invoices to the VAT Refund for Tourists office, or drop them in the box in front of it.</li>
+<li>If they total ฿20,000 ($584 / PKR 161,800) or more, show the goods, forms and invoices at the Customs Inspection for VAT Refund counter before checking in bags.</li>
+<li>Bags will probably be checked through to Lahore from Phuket, so keep anything you're claiming in your carry-on.</li>
+<li>Luxury items worth ฿40,000 ($1,169 / PKR 323,600) or more each (jewelry, watches, phones, laptops, handbags, etc.) must be shown again at the VAT office after immigration.</li>
+</ul>
+<p>The refund is a little under the full 7% VAT after fees. Refunds of ฿30,000 ($877 / PKR 242,700) or more can be claimed by mail. The Birkenstocks at ICONSIAM should qualify if they cost ฿2,000 ($58 / PKR 16,200) or more.</p>
+<p><a href="https://suvarnabhumi.airportthai.co.th/service/transportation/detail/43">Suvarnabhumi VAT refund</a></p>
+</div>
+<button type="button" class="fold-collapse">Collapse</button>
 </div>
 </section>
 </div>
